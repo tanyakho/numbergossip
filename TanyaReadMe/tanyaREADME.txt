@@ -60,7 +60,7 @@ The list is hard-coded in `app/controllers/number_gossip_controller.rb`, on line
 
 
 ======================================================
-Standard flow to upload new unique properties. 2025
+Standard flow to upload new unique properties. 2026
 
 Go to the directory numbergossip.
 
