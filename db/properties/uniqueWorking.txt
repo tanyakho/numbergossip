@@ -8,9 +8,9 @@ NU - not unique
 U?? - interesting fact, that is not known to be unique, but might help to create one
 
 0
-is the only integer that is neither positive not negative;
-is the only cardinality shared by a finite number of sets;
-is the additive identity;
+* 0 is the only integer that is neither positive nor negative;
+* 0 is the only cardinality shared by a finite number of sets;
+* 0 is the additive identity;
 
 1
 * 1 is the multiplicative identity; 
@@ -38,7 +38,6 @@ is the additive identity;
 * 2 is the only difference between two consecutive primes which is prime;
 * 2 is the only number such that if you add it to itself or multiply by itself you would get the same number; (follows from the definition of multiplication)
 * 2 is the only prime such that the sum of its divisors is another prime; (trivial) (the prime puzzles)
-* 2 is the only prime that lack letter e in its English name; checked from Number Freak
 * 2 is the only number that is not a repunit in any base (submitted by Lev Radul); checked
 
 3
@@ -49,10 +48,10 @@ is the additive identity;
 * If the n-th Fibonacci number is prime, then n must itself be prime, with the exception of 3, which is the 4th Fibonacci number; (Mathworld)
 * 3 is the only number greater than 1 which is equal to the sum of all the natural numbers less than it;
 * 3 is the only triangular number that is also prime;
-?? NS 3 is the only known number n, such that n<sup>n</sup> - n + 1 forms a square number; (the prime puzzles) actually 1 also works A006091
+* 3 is the smallest number n greater than 1 for which n<sup>n</sup> - n + 1 is a square: 3<sup>3</sup> - 3 + 1 = 5<sup>2</sup>; AI checked (the prime puzzles) actually 1 also works A006091
 * the only twin prime triplet starts at 3;
 * 3 is the only prime with period 1;
-* is the first odd prime number;
+* 3 is the first odd prime number;
 * 3 is the smallest evil number;
 * 3 is the only integer between e and pi; (wiki)
 
@@ -66,19 +65,20 @@ is the additive identity;
 * 4 is the only composite number that is equal to the sum of its prime factors; (wiki)
 * 4 is the only composite number n which doesn't divide (n-1)!; (dictionary of numbers Wells)
 * The tetrahedron has 4 Vertices and 4 faces;
-* is the only number which is equal to its factorial divided by its primorial; (the same as first composite)
+* 4 is the only nontrivial number which is equal to its factorial divided by its primorial; (the same as first composite)
 * 4 is the largest number such that its divisors plus 1 are all prime; easy to show that it has to be a power of 2
 * 4 is the smallest composite number;
 * 4 is the smallest non-Fibonacci number; (wiki)
+* 4 is the arithmetic mean of 3 and 5, the consecutive primes with the largest ratio; AI checked
 
 5
 * 5 is the smallest number of queens needed to attack every square on a standard chessboard;
 * 5 is the only prime which is the difference of two squares of primes; (because 3-2=1 hmm)
-* 5 is the only prime that is a member of 2 pairs of twin primes. As such it is the only balanced prime;
+* 5 is the only prime that is a member of 2 pairs of twin primes;
 * 5 is the only number which is equal to the sum of all primes less than itself;
 * 5 is the number of Platonic solids;
 * If the Goldbach's conjecture is true, then 5 is the only odd untouchable number; represent 2n as p+q, then the sum of the proper factors of pq is 2n+1.
-* 5 is the smallest degree at which polynomial roots are no longer findable in closed form;
+* 5 is the smallest degree for which there is no general formula for polynomial roots using arithmetic operations and radicals; AI checked
 * 5 is the smallest odd prime which is not a Gaussian prime (submitted by Sam Steingold);
 * 5 is the smallest number of vertices needed to create a non-planar graph; (wiki)
 * The only polygon that has the same number of sides and diagonals is a pentagon; (zoo of numbers)
@@ -138,7 +138,7 @@ is the additive identity;
 * 8 is the only composite cube in the Fibonacci sequence; 
 * 8 is the dimension of the octonions and is the highest possible dimension of a normed division algebra; (wiki)
 * 8 is the smallest number (except 1) which is equal to the sum of the digits of its cube; (checked with Mathematica) A046459 Also called Dudeney numbers
-* "Eight" is the lexicographically first string representing an integer in English;
+* EIGHT is the lexicographically first string representing an integer in English;
 * 8 is the sum of two first two odd primes;
 * 8 is the largest Fibonacci number with a prime neighbor; proven by Toby Gee in 1996/97 using decomposition formulas for Fibonacci neighbors. https://r-knott.surrey.ac.uk/Fibonacci/fibmaths.html
 * the smallest number of acute triangle a square can be triangulated into is 8; C. Cassidy and G. Lord, A square acutely triangulated, J. Rec. Math., 13 (1980/81), 263–268
@@ -152,7 +152,7 @@ is the additive identity;
 * 9 is the only non-trivial square consisting of only odd digits; (checked)
 * 9 is the smallest number of distinct integer-sided squares needed to tile a rectangle; (found the proof in the book of Yaglom "kak razrezat' kvadrat")
 * 9 is the smallest odd number such that no odd Fibonacci number is divisible by it; (mine) (mine A133246 Odd numbers n with property that no odd Fibonacci number is divisible by n.) (checked with Mathematica)
-NVI 9 is the arithmetic mean of the two consecutive primes which have the largest ratio; (need to check and may be put at 7) (it is not about 9)
+* 9 is the arithmetic mean of 7 and 11, the consecutive primes with the second-largest ratio of larger to smaller; AI checked
 * 9 is the only square that is the sum of two consecutive positive cubes: 9 = 1<sup>3</sup> + 2<sup>3</sup>; AI checked
 * a number is divisible by 9 if and only if the sum of its digits is divisible by 9. 9 is the largest number with this divisibility property;
 * a nine-point circle can be constructed for every triangle, and it passes through 9 significant triangle points: side midpoints, altitude foots, and midpoints between vertices and the orthocenter;
@@ -163,8 +163,8 @@ NVI 9 is the arithmetic mean of the two consecutive primes which have the larges
 * 10 is the only semi-prime number with the property that the sum as well as the difference of its prime divisors are primes (2 + 5 = 7 and 5 - 2 = 3); (Serezha checked) (this is because 5 belongs to two twin pairs)
 * 10 is the smallest noncototient, a number that can not be expressed as the difference between any integer and the total of coprimes below it; (wiki)
 * 10 is the only number such that its binary representation is the concatenation of two copies of its decimal representation; checked
-NVI 10 is the smallest number for which there are as many composite numbers less than it as there are primes; (we could have a similar property about 9 with "less or equal")
-NVI 10 is the smallest composite number (the 5th) which is smaller than the corresponding (the 5th) prime 11; (it could be a property of 11)
+* 10 is the smallest number greater than 2 for which there are equally many primes and composite numbers below it: four of each; AI checked
+* 10 is the smallest composite number that is less than the prime with the same index: it is the fifth composite number, while 11 is the fifth prime; AI checked
 * A square can be subdivided into 10 acute isosceles triangles, and 10 is the smallest such number; https://mathworld.wolfram.com/SquareDissection.html
 * The sequence of the last letters of the first ten numbers EOEREXNTEN ends in TEN;
 * 10 is the smallest nontrivial number that is both triangular and tetrahedral;
@@ -216,7 +216,7 @@ NVI 10 is the smallest composite number (the 5th) which is smaller than the corr
 * 13 is the number of intersections of diagonals inside a regular hexagon; A006561
 * 13 is the only positive integer that is the fourth root of the sum of the squares of two successive positive integers (119 and 120); (wiki) checked with AI, follows from Ljunggren’s theorem (1942)
 * 13 is the only prime which is the sum of squares of two consecutive primes (2^2 + 3^2); (because of mod 2 considerations)
-* 13 is the smallest multidigit permutable prime; (also 2, 3, 5, 7 and 11)
+* 13 is the smallest multidigit permutable prime with distinct digits; (also 2, 3, 5, 7 and 11)
 * 13 is the smallest prime p such that its cube contains the next prime after p as a substring; A052076
 
 14
@@ -252,7 +252,7 @@ NVI 10 is the smallest composite number (the 5th) which is smaller than the corr
 
 17
 * There are 17 distinct sets of regular polygons that can be packed around a point (e.g., 4 squares, 2 hexagons and 2 triangles, etc); (Serezha checked with a program)
-* There are exactly 17 ways to express 17 as the sum of 1 or more primes - 17 is the only integer which is equal to the number of prime partitions of itself; (checked)
+* There are exactly 17 ways to express 17 as the sum of 1 or more primes &mdash; 17 is the only integer which is equal to the number of prime partitions of itself; (checked) A000607 Number of partitions of n into prime parts
 * 17 is the number of wallpaper groups;
 * 17 is the only prime of the form p<sup>q</sup> + q<sup>p</sup>, where p and q are prime; (one of them should be 2, then check mod 3) (Serezha proved)
 * 17 is the only multidigit number n such that n + SOD(n) and n - SOD(n) are square numbers, where SOD means sum of digits; (checked with Mathematica, the other numbers are 2 and 8)
@@ -260,17 +260,16 @@ NVI 10 is the smallest composite number (the 5th) which is smaller than the corr
 * 17 is the smallest odd prime such that no odd Fibonacci number is divisible by it; (virtue science No odd Fibonacci Number is divisible by 17) (checked with Mathematica) (http://mathworld.wolfram.com/FibonacciNumber.html) (mine A133247 Prime numbers p with property that no odd Fibonacci number is divisible by p.), R. Honsberger. A Second Look at the Fibonacci and Lucas Numbers. Ch. 8 in Mathematical Gems III. Washington, DC: Math. Assoc. Amer.,(1985).
 * 17 is the minimum number of Sudoku clues that produces a unique answer; (http://www.technologyreview.com/blog/arxiv/27469/)
 * 17 is the smallest number of vertices for a complete graph to have, so that when the graph's edges are colored in three colors, there always exists a monochromatic triangle; Ramsey theorem
-* 17 is the only integer which is equal to the number of prime partitions of itself; (prime puzzles) A000607 Number of partitions of n into prime parts. 
 * 17 is the smallest number n such that there is a set of n consecutive integers none of which is relatively prime to all the others; https://math.stackexchange.com/questions/1780933/show-that-among-any-consecutive-16-natural-numbers-one-is-coprime-to-all-other/3080859#3080859
 * 17 is the only prime that is the average of two consecutive Fibonacci numbers: (13 + 21)/2 = 17; [Honaker] (average is a half of the next Fib number, equivalent to saying that 34 is the only Fib number that is twice a prime) checked
 * 17 is the only prime equal to the sum of the decimal digits of its cube: 17<sup>3</sup> = 4913, and 4 + 9 + 1 + 3 = 17; (maybe easy to prove that it is the only prime) A046459
 * Consider a sequence of real numbers in [0, 1) such that the first two lie in different halves of the interval, the first three in different thirds, and so on. Each subinterval includes its left endpoint but excludes its right endpoint. The maximum possible length of such a sequence is 17; (Berlekamp & Graham, 1970, example 63). (wiki) checked with AI
 * 17 is the smallest prime whose sum of digits is a cube;
-NVI 17 is the only positive prime in the signed sequence of Genocchi numbers; (too special)
-NVI 17 is the smallest prime that is the average of the squares of two primes (3 and 5);
-* 17 is the smallest prime with no non-squarefree neighbors; trivial
-NVI 17 is the middle term of the longest arithmetic progression of primes with a common difference of 6; (it contains 5 terms, all other sequences has a member divisible by 5) (not very interesting as it is not about 17)
-NVI 17 is the smallest prime for which the decimal expansion of the reciprocal 1/17 contains all 10 digits; (they repeat themselves)
+* 17 is the only positive prime in the signed sequence of Genocchi sequence; AI checked
+* 17 is the smallest prime that is the average of the squares of two primes (3 and 5);
+* 17 is the smallest prime with no squarefree neighbors; trivial
+* 17 is the middle term of the unique longest arithmetic progression of primes with common difference 6: 5, 11, 17, 23, 29; AI checked
+* 17 is the smallest number whose reciprocal contains all ten digits in its decimal expansion: the repeating block of 1/17 is 0588235294117647; AI checked
 
 18
 * 18 is the smallest difference between an emirp and its reverse; (we proved)
@@ -295,11 +294,11 @@ NVI 17 is the smallest prime for which the decimal expansion of the reciprocal 1
 * 19 is the smallest number that is equal to the product of its digits plus the sum of its digits;
 * The second repunit prime has 19 digits; (checked with Mathematica)
 * 19 is the only number m such that m<sup>prime(m)</sup> has exactly m + prime(m) decimal digits: The 19th prime is 67, and 19<sup>67</sup> has 86 = 19 + 67 digits; checked with AI
-NVI 19 is the smallest prime equal to the product of twin primes plus their arithmetic mean (3*5 + 4 = 19);
-NVI With respect to divisibility, 19 has a very simple test: 19 divides 100a + b if and only if it divides a + 4b; (wiki) (checked)
-NVI 19 is the smallest prime which is the sum of three distinct primes; (too artificial) (checked 19 = 11+3+5)
+* 19 is the smallest prime equal to the product of twin primes plus their arithmetic mean: 19 = 3 &times; 5 + (3 + 5)/2; AI checked
+* 19 is the smallest prime that is a sum of three distinct primes: 19 = 3 + 5 + 11; AI checked
 * 19 is the smallest prime ending in a composite digit; (it could end only in 9)
 * 19 is the smallest number sandwiched between two numbers that are products of 3 primes; checked
+
 
 20
 * 20 is the maximum number of moves needed to solve the Rubik's cube, also called the God's number;
@@ -307,10 +306,9 @@ NVI 19 is the smallest prime which is the sum of three distinct primes; (too art
 * 20 is the smallest number that cannot be either prefixed or followed by one digit to form a prime; (mine A124665: Numbers that cannot be either prefixed or followed by one digit to form a prime.)
 * 20 is the largest number of set cards without a set; (need confirmation)
 * 20 is the smallest number n such that 6n-1 and 6n+1 are composites; checked A060461
-NVI 20 is the smallest abundant number that is not a multiple of 3; (checked)
+* 20 is the smallest abundant number that is not a multiple of 3; (checked)
 
 21
-* 21 is the smallest number of distinct integer-sided squares needed to tile a square; (http://mathworld.wolfram.com/PerfectSquareDissection.html)
 * 21 is the number of spots on a standard cubical die (1+2+3+4+5+6); (checked)
 * A square which can be dissected into a number of smaller squares with no two equal is called a perfect square dissection. The smallest number of squares participating in a perfect dissection is 21; checked discovered in 1978 by A. J. W. Duijvestijn 
 * 21 is the number of connected graphs with 5 vertices; A001349
@@ -325,8 +323,8 @@ NVI 20 is the smallest abundant number that is not a multiple of 3; (checked)
 * 22 is the only fixed point of the <a href="http://en.wikipedia.org/wiki/Look-and-say_sequence">Look and Say</a> operation; (checked)
 * 22 is the smallest number that can be partitioned into sets integers such that the sum of their reciprocals is 1 in more than one way; checked
 * 22 is famous as the numerator of of 22/7, commonly used rational approximation for pi with small denominator;
-NVI 22 is the smallest multidigit composite palindrome such that the concatenation (211) as well as the sum (13) of its prime factors are prime; (it is the smallest multidigit palindrome - period. Not to mention that concatenation is not uniquely defined)
-NVI 22 is the smallest number which can be expressed as the sum of two primes in three ways;
+* 22 is the smallest multidigit composite palindrome whose prime factors, listed with multiplicity in nondecreasing order, both sum and concatenate to primes: 2 + 11 = 13 and 2 followed by 11 gives 211; AI checked
+* 22 is the smallest number expressible as a sum of two primes in three unordered ways, allowing equal summands: 22 = 3 + 19 = 5 + 17 = 11 + 11; AI checked
 * When cutting a circle with just six line segments, the maximum number of pieces that can be so created is 22. In addition to that, cutting a circle with five circles, the maximum number of pieces is also 22; A000124, A014206
 * 22 is a catch, as in Catch-22;
 * 22 is the only palindrome with an even number of digits that can be expressed as a sum of two palindromic primes; checked, my proof in A356824
@@ -336,20 +334,20 @@ NVI 22 is the smallest number which can be expressed as the sum of two primes in
 
 23
 * 23 is the smallest group of people where there is more than a 50% chance that 2 people will share the same birthday (day and month, not year);
-* 23 is the smallest isolated prime, i.e., not an element of a set of twin primes; [Francis] (what about 2?)
+* 23 is the smallest odd isolated prime, i.e., not an element of a set of twin primes; [Francis]
 * 23 is the smallest prime whose reversal is a power: 32 = 2<sup>5</sup>; [Trigg]
 * 23 is the only prime p such that p! is p digits long; (I checked) (the only non-primes are 1, 22, 24)
 * 23! is the least pandigital factorial, that is it contains all the digits 0 through 9 at least once; (checked with Mathematica)
 * A web page about 23: <a href="http://en.wikipedia.org/wiki/23_Enigma">23 Enigma</a> in Wikipedia;
 * 23 is the smallest prime p such that the ring of integers in the cyclotomic field of pth roots of unity does not have unique factorization (submitted by Qiaochu Yuan); (checked - equivalent to the class group being non-trivial, A061653)
 * 23 is the smallest <a href="http://en.wikipedia.org/wiki/Pillai_prime">Pillai Prime</a> (submitted by Jonathan Vos Post); (A063980 Pillai primes: p such that there exists an integer m such that m!+1 is 0 mod p and p is not 1 mod m.)
-* 23 is the smallest home prime that is home to two primes; A118756
+* 23 is the smallest home prime that is home to exactly two numbers; A118756
 * Hilbert suggested 23 math problems as the challenge for the 20th century;
 * 23 is the smallest integer that cannot be written as a sum of 8 or fewer positive cubes (the only other number is 239); A018886
 * 23 is the largest number that cannot be written as a sum of perfect squares greater than 1;
 * 23 is the largest number which cannot be expressed as the sum of two positive nonsquarefree numbers; checked with AI, A331801
 * 23 is the largest positive integer that cannot be written as a sum of one or more distinct perfect powers, with 1 allowed as a summand; checked with AI
-NVI 23 is the number of elementary 2-fold polychords; (too special) in Michael Keith's classification for the 12-tone equal-tempered scale, checked with AI
+* 23 is the smallest prime with a composite number of 1s in its binary representation: 23 is 10111 in binary, which contains four 1s; AI checked
 * 23 is the minimum number of integer-sided boxes that tile a rectangular box so that no two boxes share a common length; checked with AT
 * 23 is the smallest prime that can be written as a sum of three distinct primes in two different ways: 23 = 5 + 7 + 11 = 3 + 7 + 13; checked with AI
 * There are 23 primes which can not be written as a sum of nonunit cubes; A078133 checked with AI
@@ -357,20 +355,20 @@ NVI 23 is the number of elementary 2-fold polychords; (too special) in Michael K
 * 23 is the smallest prime which is not the sum of two Ulam numbers; checked [Guy] A002858
 * 23 is equal to the product plus sum of the first twin primes, i.e., 3*5 + (3+5) = 23; 
 * 23 is 3<sup>3</sup> - 2<sup>2</sup>: the difference of the first two consecutive pairs of primes into corresponding powers; (trivial, it is the smallest such number)
-NVI 23 is the smallest prime number with consecutive digits; (strictly speaking 2, 3, 5, 7, are good too) (A006055 Primes with consecutive (ascending) digits.)
+* 23 is the smallest multidigit prime whose decimal digits are consecutive and increasing; AI checked (A006055 Primes with consecutive (ascending) digits.)
 * The third repunit prime has 23 digits; (checked with Mathematica) 
-NVI 23 is the smallest prime for which the sum of the squares of its digits is also an odd prime; (it is obvious that the first digit should be odd, for 11 the sum of the squares of the digits is prime))
+* 23 is the smallest prime for which the sum of the squares of its decimal digits is an odd prime: 2<sup>2</sup> + 3<sup>2</sup> = 13; AI checked
 
 24
 * 24 is the only number that is the product of all the numbers less than its square root;
-* 24 divides the difference between any two prime squares greater than three; [Walser]
+* 24 divides the difference between the squares of any two primes greater than 3; [Walser]
 * There are 24 rotations of a cube;
 * The diagonals of a regular hexagon divide it into 24 regions; A007678
 * 24 is the largest number n such that n! has n digits; A058814
 * Subtracting one from each of its divisors (except 1 and 2, but including itself) yields a prime number - 24 is the largest number with this property;
 * 24 is the smallest abundant factorial; (mine A124657: Factorials that are abundant numbers.)
 * 24 is the only n greater than 1 such that the sum of squares of integers from 1 to n inclusive is itself a square. In other words, 24 is the only non-trivial solution to the cannonball problem; (from planetMath.org tattersall 2005) (Sum of squares is n(n+1)(2n+1)/6 is a square. Multiples are coprime. Hence one of them is a square, the other is twice a square and the other is thrice a square. Or one is 6 times a square. We can consider all combinations)
-NVI 24 is the smallest number which is the sum of two distinct odd primes in three ways, i.e., 24 = 5 + 19 = 7 + 17 = 11 + 13;
+* 24 is the smallest number that is a sum of two distinct odd primes in exactly three ways, ignoring order: 24 = 5 + 19 = 7 + 17 = 11 + 13; AI checked
 * Three are 24 types of jigsaw pieces including the trivial square;
 
 25
@@ -385,8 +383,8 @@ NVI 24 is the smallest number which is the sum of two distinct odd primes in thr
 * 26 is the smallest non-palindrome with a palindromic square;
 * 26 is the number of sporadic finite simple groups (submitted by Paton J. Lewis);
 * 26 is the smallest semiprime sandwiched between two not squarefree numbers (submitted by Massimo Kofler); checked
-NVI 26 is the number of minimal primes; (the definition of minimal primes is not widely known - only in prime pages)
-NVI 26 is the smallest of only two numbers which contain exactly the first three digits in its unique prime factorization (26 = 13*2, the other one is 62 = 2*31);
+* There are exactly 26 primes that cannot be changed into another prime by deleting one or more decimal digits while preserving the order of the remaining digits. These are called minimal primes; AI checked
+* 26 is the smaller of the two numbers whose prime factorizations use exactly the digits 1, 2, and 3, each once, when written without exponents: 26 = 2 &times; 13 and 62 = 2 &times; 31; AI checked
 * 26 is the smallest positive number that is one less than a cube, while the sum of digits is a cube; checked
 
 27
@@ -416,7 +414,7 @@ NVI 26 is the smallest of only two numbers which contain exactly the first three
 * 29 is the maximum number of squares a chess bishop can visit, if it is only allowed to visit each square once, where passed through squares count as visited;
 * 29 is the largest number such that sum of its digits is greater than the number of primes up to it; checked
 * 29 is the smallest prime of form p<sup>p</sup> + 2; checked
-NS None of the first 29 natural numbers have more than two different prime factors - this is the longest such consecutive sequence;
+* 29 is the maximum length of a run of consecutive numbers each having at most two distinct prime factors, attained by 1, 2, &hellip;, 29; AI checked
 * 29 is the smallest prime equal to the sum of three consecutive squares: 29 = 2<sup>2</sup> + 3<sup>2</sup> + 4<sup>2</sup>;
 * There are 29 distinct three-dimensional pentacubes (glued from five identical cubes by joining faces); mathworld
 
@@ -433,26 +431,24 @@ NS None of the first 29 natural numbers have more than two different prime facto
 * 31 is the number of minimal composites which cover the set of composites in base 10; (prime curios)
 * There are only 31 numbers which cannot be expressed as the sum of distinct squares; [Bohman, Fröberg & Riesel] (checked online) A001422
 * There are only 31 numbers which when multiplied by any power of 4 are not the sums of 4 distinct squares; A001948
-* 31 = 2<sup>2</sup> + 3<sup>3</sup>, i.e., the sum of the first two primes raised to themselves;
+* 31 is the smallest prime obtained by raising each of the first n primes to itself and adding the results: 31 = 2<sup>2</sup> + 3<sup>3</sup>; AI checked
 * 31 is the smallest prime that is a sum of two triangular numbers with prime indices; checked
-NT 31 is the smallest prime such that replacing each digit d with d copies of the digit d produces another prime; (A057628 Primes such that replacing each digit d with d copies of the digit d produces a prime. Zeros are not allowed.) The sequence starts with 11
-NVI 31 is the smallest positive integer that can be written in two different ways as a sum of at least three successive powers of an
-integer greater than 1, starting with the zeroth power: 31 = 1 + 2 + 4 + 8 + 16 = 1 + 5 + 25; (too cumbersome)
-NVI 31 is the first prime number that may be expressed as the sum of the first n (in this case 2) successive primes each raised to the power of itself; (what primality has to do with it?)
+* 31 is the smallest prime with no zero digits that becomes a different prime when each decimal digit d is replaced by d copies of itself: 31 becomes 3331; AI checked
+* 31 is the smallest number written entirely with 1s in two different bases, using at least three digits in each: 31 = 11111<sub>2</sub> = 111<sub>5</sub>; AI checked
 * 31 is the smallest prime p such that neither 6p-1 nor 6p+1 are primes; (checked with Mathematica)
-NVI 31 is the smallest prime which is the sum of two Smith numbers (4 + 27); (p.c.) (checked)
+* 31 is the smallest prime which is the sum of two Smith numbers (4 + 27); (p.c.) (checked)
+
 
 32
 * 32 is conjectured to be the highest power of two with all prime digits; (checked upto 86, then is follows from 86 conjecture)
-?? 32 is the highest known prime power with all decimal digits being prime; (25 is good too. I can prove that for squares 25 is the only one)
-* There are 32 mountain (with digits going up then down) primes with three digits; checked
-8 The truncated icosahedron, more widely known as a soccer ball, has 32 faces;
+* As of December 2026, 32 is the largest known composite prime power whose decimal digits are all prime; AI checked (current record not independently confirmed) (25 is good too. I can prove that for squares 25 is the only one)
+* There are 32 three-digit primes whose middle digit is greater than both other digits; AI checked
+* The truncated icosahedron, more widely known as a soccer ball, has 32 faces;
 
 33
 * 33 is the largest number that is not a sum of distinct triangular numbers; A053614
 * 33 is the smallest 2-digit palindrome which is also palindromic in binary (submitted by Andy Edwards); A007632
 * The smallest run of 3 consecutive integers that are semi-primes (the product of two primes) begins with 33; (checked) (why is this about 33?)
-* 33 is the largest positive integer that can not be expressed as a sum of different triangular numbers; ((wiki A053614)
 * 33 is the largest integer n for which the number of primes less than or equal to n equals n/3; checked
 
 34
@@ -490,12 +486,11 @@ NVI 31 is the smallest prime which is the sum of two Smith numbers (4 + 27); (p.
 * A web page about 37: <a href="http://thirty-seven.org/index.html" class='external text' title="http://thirty-seven.org/index.html">"37 Factoids" page</a>;
 * Every positive integer is the sum of at most 37 fifth powers; (wiki)
 * 37 is the smallest prime that doesn't divide the order of the Monster group; (wiki) A002267 
-* Every positive integer is the sum of at most 37 fifth powers; (wiki)
 * 37 is the smallest number that appears in its factorial twice; checked
 * 37 is the smallest emirp that doesn't have a twin; checked
 
+
 38
-* 38 is the magic constant in the only possible magic hexagon (which utilizes all the natural integers up to and including 19); (mathworld)
 * XXXVIII (=38) is lexicographically the last string which represents a valid Roman numeral;
 * 38 is the largest even number which cannot be written as the sum of two odd composite numbers; (wiki) (Serezha checked - AIME 1984)
 * 38 is the magic sum of the only non-trivial magic hexagon; wiki
@@ -522,7 +517,7 @@ NVI 31 is the smallest prime which is the sum of two Smith numbers (4 + 27); (p.
 * 41 is the smallest half-quartan prime: p = (x<sup>4</sup> + y<sup>4</sup>)/2; (sloane)
 * 41 is the smallest number such that the sum of its divisors equals 3 times its reverse (41 + 1 = 3*14); (checked with Mathematica)
 * 41 is the first century with nine prime years; A186311
-NVI 41 is the smallest prime equal to x^2 + y^2 + z^2, where x, y, and z, are three distinct positive factorials; (too special)
+* 41 is the smallest prime that is a sum of the squares of three distinct factorials: 41 = (1!)<sup>2</sup> + (2!)<sup>2</sup> + (3!)<sup>2</sup>; AI checked
 * 41 is the smallest prime formed from reverse concatenation of two consecutive squares;
 * 41 is the smallest prime beginning with a composite digit;
 * 41 is the smallest number that is the sum of three non-negative squares in three ways; A224443
@@ -563,10 +558,10 @@ NVI 41 is the smallest prime equal to x^2 + y^2 + z^2, where x, y, and z, are th
 * 46 is the largest even integer for which there is no pair of abundant numbers that add up to it; (planetMath.org) (proof at http://planetmath.org/encyclopedia/EmpiricalProofThatEverySufficientlyLargeEvenIntegerCanBeExpressedAsTheSumOfAPairOfAbundantNumbers.html)
 
 47
-NT The 47th Fibonacci and Lucas numbers are both prime. 47 is the largest known index common to both the Fibonacci and Lucas primes;
-* 47 is the smallest number n for which 666<sup>n</sup> has a digit sum of 666; (checked in Mathematica: 47, 51, no more less than 1000) A080327, found new one 148091
+* As of December 2026, 47 is the second-largest known index n for which the n<sup>th</sup> Fibonacci and Lucas numbers are both prime; AI checked A080327, found new one 148091
+* 47 is the smallest number n for which 666<sup>n</sup> has a digit sum of 666; (checked in Mathematica: 47, 51, no more less than 1000)
 * 47 is the largest number of cubes that cannot tile a cube; https://arxiv.org/pdf/1910.06206.pdf
-NS ?? 47 is the largest known number, n, such that n and n + 1 are both Ulam numbers; [McCranie]
+* As of December 2026, 47 is the largest known number n such that n and n + 1 are both Ulam numbers; AI checked [McCranie]
 
 48
 * 48 is the smallest number with 10 divisors;
@@ -584,7 +579,7 @@ NS ?? 47 is the largest known number, n, such that n and n + 1 are both Ulam num
 50
 * The diagonals of a regular septagon divide it into 50 regions; A007678
 * 50 is the smallest number that can be written as the sum of two squares in two distinct ways 50 = 49 + 1 = 25 + 25;
-NT 50 is the smallest number m such that sum of each digits of prime(m) raised to m is prime. I.e., prime(50) = 229, 2^50 + 2^50 + 9^50 is prime; (too special) not true, also 1, 5, and 26, 65
+* 50 is the smallest number m for which the sum of the m<sup>th</sup> powers of the digits of the m<sup>th</sup> prime is an odd prime: prime(50) = 229 and 2<sup>50</sup> + 2<sup>50</sup> + 9<sup>50</sup> is prime; AI checked
 
 51
 * 51 is the smallest number which can be written with all the digits from 1 to 5 (without repetition) as a sum of primes: 51 = 2 + 3 + 5 + 41. Note that the highest digit (5) and the lowest digit (1) are the digits of 51 (submitted by Peter Rowlett); (trivial)
@@ -617,7 +612,7 @@ NT 50 is the smallest number m such that sum of each digits of prime(m) raised t
 * 55 is the smallest multi-digit triangular number which is a palindrome; (I checked)
 * 55 is the product of the smallest sexy prime pair; trivial
 * 55 is the only multi-digit Fibonacci number using one digit; link to proof in A045504
-?? 55 might be the largest Fibonacci palindrome; (A045504 Palindromic Fibonacci numbers. Checked up to F(10000) - Michel ten Voorde) Checked up to Fibonacc(10^8)
+* As of December 2026, 55 is the largest known palindromic Fibonacci number; AI checked (A045504 Palindromic Fibonacci numbers. Checked up to F(10000) - Michel ten Voorde) Checked up to Fibonacc(10^8)
 * 55 is the smallest number sandwiched between two numbers that are products for four primes; checked.
 * Not counting trivial 1, 55 is the smallest triangular number that is also square-pyramidal; A000330
 
@@ -637,7 +632,6 @@ NT 50 is the smallest number m such that sum of each digits of prime(m) raised t
 * 59 is the center prime number in a 3x3 prime magic square that has the smallest possible magic constant 177; (A discovery attributed to R. Ondrejka http://mathworld.wolfram.com/PrimeMagicSquare.html)
 * The regular icosahedron has 59 stellations; (http://mathworld.wolfram.com/IcosahedronStellations.html)
 * 59 is the first century with seven prime years; A186311
-NT 59 is the smallest number whose 4<sup>th</sup> power is of the form a<sup>4</sup>+b<sup>4</sup>-c<sup>4</sup>; AI checked, 7 is smaller
 * 59 is the smallest number which when divided by 2, 3, 4, 5, and 6 leaves remainders of 1, 2, 3, 4 and 5, respectively;
 
 60
@@ -647,7 +641,7 @@ NT 59 is the smallest number whose 4<sup>th</sup> power is of the form a<sup>4</
 * 60 is the smallest number divisible by the numbers 1 to 6;
 * 60 is the smallest number with exactly 12 divisors;
 * 60 is the largest integer such that every smaller integer greater than 1 and coprime to it is a prime power;
-?? 60 is conjectured to be the largest positive integer that cannot be written as p + qr, where p, q, and r are pairwise distinct primes; (A100952).
+* As of December 2026, 60 is the largest known number that cannot be written as p + qr, where p, q, and r are pairwise distinct primes; AI checked (A100952).
 
 61
 * The 61st Fibonacci number (2504730781961) is the smallest Fibonacci number which contains all the digits from 0 to 9;
@@ -663,11 +657,11 @@ NT 59 is the smallest number whose 4<sup>th</sup> power is of the form a<sup>4</
 * 62 is the smallest inconsummate number in base 10: no number is a 62-multiple of the sum of its digits;
 * 62 is the only number whose cube (238328) consists of 3 digits each occurring 2 times; (checked with Mathematica)
 * 62 is the smallest number that can be written as the sum of 3 distinct squares in 2 ways: 62 = 1<sup>2</sup> + 5<sup>2</sup> + 6<sup>2</sup> = 2<sup>2</sup> + 3<sup>2</sup> + 7<sup>2</sup>; (too special and boring)
-NVI 62 is the biggest of only two numbers which contain exactly the first three digits in its unique prime factorization; trivial and not unique
+* 62 is the larger of the only two numbers whose prime factorizations, written without exponents, use only the digits 1, 2, and 3, each exactly once: 26 = 2 &times; 13 and 62 = 2 &times; 31; AI checked trivial and not unique
 
 63
 * 63 is the smallest number out of two (the other being 69) such that the common alphabetical value of its Roman representation is equal to itself (LXIII - 12+24+9+9+9 = 63); (Serezha wrote a program)
-* 63 is the central value of a 5-by-5 magic cube. By the way, such a cube was discovered only in 2013, and smaller magic cubes, except for the trivial one, do not exist; https://mathworld.wolfram.com/news/2003-11-18/magiccube/
+* 63 is the central entry of the 5-by-5-by-5 normal perfect magic cube discovered in 2003; AI checked
 
 64
 * 64 is the number of squares on a chessboard;
@@ -693,7 +687,7 @@ NVI 62 is the biggest of only two numbers which contain exactly the first three 
 * 66 is the smallest abundant palindrome; (mine) (checked)
 * 66 is the number of triangular polyominoes with 8 cells; A000577
 * 66 is the smallest palindrome which is a product of three distinct primes (submitted by Massimo Kofler); checked, A046393
-* 66 is the smallest triangular number which is a product of three primes; checked A128896
+* 66 is the smallest triangular number which is a product of three distinct primes; checked A128896
 
 67
 * 67 is the only number such that the common alphabetical value of its Roman representation is equal to its reversal (LXVII - 12+24+22+9+9=76); (Serezha wrote a program)
@@ -703,9 +697,9 @@ NVI 62 is the biggest of only two numbers which contain exactly the first three 
 68
 * 68 is the smallest exponent of a power of 2 that contains all ten digits; A130694
 * 68 is the smallest composite number that becomes prime by turning it upside down; A048889
-?? 68 is the largest known number expressible as a sum of two primes in exactly two ways: 68 = 7 + 61 = 31 + 37; A000954, A045917, conjecture
+* As of December 2026, 68 is the largest known number expressible as a sum of two primes in exactly two ways, disregarding order: 68 = 7 + 61 = 31 + 37; AI checked A000954, A045917, conjecture
 * Out of all 2-digit strings, 68 is the last to appear in the decimal expansion of pi; A032510
-?? 68 is the largest known number of non-overlapping discs that fit on a chessboard when each disc’s diameter equals the side of one square; Number Freak, conjecture.
+* As of December 2026, 68 is the largest known number of non-overlapping discs that fit entirely on a chessboard when each disc's diameter equals the side of one square; AI checked Number Freak, conjecture.
 
 69
 * 69 is the smallest strobogrammatic number which is not a palindrome;
@@ -719,15 +713,15 @@ NVI 62 is the biggest of only two numbers which contain exactly the first three 
 70
 * 70 is the smallest weird number; A006037
 * 70 is the largest known number n such that 2<sup>n</sup> has a digit sum of n (the only other such number known is 5); (2^70 has a digit sum of 70 The only other number with this property I found with Mathematica is 5) (zak seidov from seqfans confirmed upto 20,000 and David Wilson provided some reasoning)
-* 70 is the only non-trivial square number of cannonballs that can be piled into a square pyramid (submitted by <a href="http://www.knowltonmosaics.com/">Ken Knowlton</a>); (checked - famous cannonball problem)
+* 70 is the only number n greater than 1 for which n<sup>2</sup> cannonballs can be arranged both in a square and in a complete square pyramid: 70<sup>2</sup> = 1<sup>2</sup> + 2<sup>2</sup> + &hellip; + 24<sup>2</sup> = 4900 (submitted by <a href="http://www.knowltonmosaics.com/">Ken Knowlton</a>); AI checked (checked - famous cannonball problem)
 * 70 is the smallest pentagonal number which is a product of 3 distinct primes (submitted by Massimo Kofler); checked.
 * 70 is the smallest number n such that the sum of proper divisors of n exceeds n, yet no subset of them adds to n; checked, Number Freak.
 
 71
 * 71 is the only two-digit number n such that (n<sup>n</sup> &minus; n!)/n is prime; (checked with Mathematica)
 * 71 is the largest of the supersingular primes, i.e., the set of primes that divide the group order of the Monster group; (checked at Mathworld)
-* 7! + 1 = 71<sup>n</sup>. Moreover, 71 is the largest known number n such at its square is 1 plus a factorial; known as a Brocard's problem
-* 71<sup>3</sup> = 357911: the concatenation of five consecutive primes; checked
+* As of December 2026, 71 is the largest known number whose square is one more than a factorial: 71<sup>2</sup> = 7! + 1; AI checked A085692 known as a Brocard's problem
+* 71<sup>3</sup> = 357911: the concatenation of five consecutive odd numbers; checked
 
 72
 * 72 is the smallest Achilles number, a number that is powerful but not a perfect power; A052486
@@ -791,7 +785,7 @@ NVI 62 is the biggest of only two numbers which contain exactly the first three 
 81
 * 81 is the only integer (except 1) which is the square of the sum of its digits; (checked with Mathematica)
 * 81 is the only 2-digit number that equals the sum of its digits to the power of the number of its digits; checked A038178
-NVI 81 is one of four numbers (the other three are 1, 1458 and 1729) which, when its digits are added together, produces a sum which, when multiplied by its reversed self, yields the original number: 1 + 8 = 9 and 9 * 9 = 81. (although this case is somewhat degenerate, as the sum has only a single digit); (subcase of above) too long, too special.
+* 81 is one of exactly four numbers equal to the product of their digit sum and the reversal of that sum (the others are 1, 1458, and 1729): 8 + 1 = 9 and 9 &times; 9 = 81; AI checked (subcase of above) too long, too special.
 
 82
 * 82 is the smallest number that becomes a square when concatenated with its predecessor; A054214
@@ -830,7 +824,6 @@ NVI 81 is one of four numbers (the other three are 1, 1458 and 1729) which, when
 * 88 is the number of keys on the piano;
 * 88 is the smallest number whose square has no isolated digits: 88<sup>2</sup> = 7744; AI checked
 * 88 is the smallest number such that its square has all its digits twice; (mine) (mine A125304: a(n) is the smallest number such that its n power has all its digits twice.)
-NVI In sexual parlance 88 is used to describe oral sex performed twice (ate twice);
 
 89
 * 89 is the smallest number for which the positive sum of all odd primes less than or equal to it is a square; should submit
@@ -934,10 +927,10 @@ NVI In sexual parlance 88 is used to describe oral sex performed twice (ate twic
 * 105 is the smallest order of a cyclotomic polynomial containing a coefficient that differs from 0, 1, or -1; (wiki http://en.wikipedia.org/wiki/Root_of_unity)
 * 105 is the smallest odd number such that its Euler totient function is smaller than the Euler totient function of its successor; A161962
 * 105 is the smallest integer whose English name includes all five vowels at least once; A058179
-* 105 is the smallest number n such that 2<sup>n</sup> contains a pandigital substring (105<sup>2</sup> = 40(5648192073)03340847894502572032); A115935
+* 105 is the smallest number n such that 2<sup>n</sup> contains a pandigital substring: 2<sup>105</sup> = 40(5648192073)03340847894502572032; A115935
 * 105 is the smallest product of 3 distinct odd primes; [Gallardo] (checked)
 * 105 is a part of a famous Ramanujan formula including pi: 105/&pi;<sup>4</sup> = (1 + 1/2<sup>4</sup>)(1 + 1/3<sup>4</sup>)(1 + 1/5<sup>4</sup>)(1 + 1/7<sup>4</sup>)(1 + 1/11<sup>4</sup>)&hellip;, with one factor for each prime; [Ramanujan] AI checked
-?? 105 is conjectured by Paul Erd&#337;s to be the largest number n for which n &minus; 2<sup>k</sup> is prime whenever 2 &le; 2<sup>k</sup> &lt; n; still not known, checked by AI
+* As of December 2026, it remains an open conjecture of Paul Erd&#337;s that 105 is the largest number n for which n &minus; 2<sup>k</sup> is prime whenever 2 &le; 2<sup>k</sup> &lt; n; AI checked A039669
 
 106
 * 106 is the smallest three-digit semiprime; A001358
@@ -952,7 +945,7 @@ NVI In sexual parlance 88 is used to describe oral sex performed twice (ate twic
 * 108 is 3 hyperfactorial, that is the product of the first three numbers raised to themselves: 108 = 1<sup>1</sup> * 2<sup>2</sup> * 3<sup>3</sup>;
 * 108 is the smallest number whose divisors contain every digit at least once; (checked with Mathematica) A095050
 * 108 is the smallest n such that n-th Fibonacci number is divisible by n, n + 1 and n - 1; A221018
-* The interior angles of an equilateral pentagon measure 108 degrees each;
+* The interior angles of a regular pentagon measure 108 degrees each;
 * There are 108 free polyominoes of order 7; (see A000105) (too special)
 
 109
@@ -992,7 +985,7 @@ NVI In sexual parlance 88 is used to describe oral sex performed twice (ate twic
 115
 * 115 is the smallest three-digit integer, abc, such that (abc)/(a*b*c) is prime; [Patterson] A001103
 * 115 is the smallest number that belongs to emirpimes pair with the product that has a prime digital sum; A181931 
-NVI 115 (or 5! - 5) is the smallest composite number of the form p! - p, where p is prime; [Bakker] too trivial
+* 115 is the smallest composite number of the form p! - p, where p is prime: 115 = 5! - 5 = 5 &times; 23; AI checked [Bakker] too trivial
 
 116
 * 116 is the smallest three-digit number n such that n! + 1 is prime; A002981
@@ -1095,21 +1088,20 @@ NVI 115 (or 5! - 5) is the smallest composite number of the form p! - p, where p
 * 130 is the largest number that cannot be expressed as a sum of at most four hexagonal numbers; AI checked
 
 131
-NS 131 is the smallest palindromic integer n such that 2n<sup>2</sup> contains 2 consecutive twos; [De Geest] checked
+* 131 is the smallest palindromic integer n such that 2n<sup>2</sup> contains 2 consecutive twos; [De Geest] checked
 * The 131st Fibonacci number (1066340417491710595814572169) is the smallest Fibonacci prime which contains all the digits from 0 to 9; [Wu] (checked with Mathematica)
 * 131 is the smallest number n such that n + 1 and n &minus; 1 each has exactly 3 distinct prime factors; checked, submitted A357075
 * 131 is the smallest Honaker prime: the sum of its digits equals the sum of the digits of its index (32) in the prime sequence; (checked Mathematica coding) (from OEIS) (A033548 Honaker primes: primes P(k) such that sum of digits of P(k) equals sum of digits of k.)
 * 131 is the smallest prime that is a concatenation of a prime and its first digit; (from OEIS) (A085414 Primes that are a concatenation of a prime and its first digit.)
 * 131 is the smallest palindromic prime made of only two digits such that swapping those digits creates another prime; (from OEIS) (A088288 Palindromic primes made of only two digits say a and b such that replacing a by b and vice versa one gets another prime.)
 * 131 is the smallest prime which stays prime when the end digits (on both sides) are repeated once (11311 is also prime); (checked Mathematica coding) (from OEIS) ( A116519 Primes which stay prime when the end digits (on both sides) are repeated once.)
-* 131 is the smallest mountain prime; A134951
+* 131 is the smallest mountain prime: a prime whose digits begin and end with 1, strictly increase to a peak, and then strictly decrease; AI checked A134951
 * 131 is the smallest palindromic prime with three primes embedded in it (13, 3 and 31); [Necula] (trivial)
 
 132
 * 132 is the smallest composite number that uses exactly the same digits as its prime factors: 132 = 2 * 2 * 3 * 11; A035141
 * 132 is the smallest number n such that n concatenated with itself gives the product of two numbers which differ by 1 (132132 = 363 * 364); A116154
 * If you take the sum of all the 2-digit numbers you can make from 132, you get 132: 12 + 13 + 21 + 23 + 31 + 32 = 132: 132 is the smallest number with this property, except for trivial cases of two-digit numbers divisible by 11; (wiki) (checked - it is easy to see that the number should be divisible by 11) A241754 A241899
-NVI When counting in binary with fingers, expressing 132 as 0010000100 results in the isolation of the middle fingers of each hand, a gesture generally considered rude;
 
 133
 * 133 is the smallest number n such that sum of its digits of n equals the least prime dividing n and sum of squares of digits of n equals the greatest prime dividing n; A217690
@@ -1166,13 +1158,13 @@ NVI When counting in binary with fingers, expressing 132 as 0010000100 results i
 144
 * 144 is a dozen dozens, or one gross;
 * 144 is the only composite square in the Fibonacci sequence; (found a reference to a proof)
-* 144 is the smallest square such that there exists another square &mdash; 441 &mdash; with the same set of digits; (checked) (A034289 Squares which can be rearranged into squares with the same number of digits.)
+* 144 is the smallest square such that there exists another square &mdash; 441 &mdash; with the same multiset of digits; (checked) (A034289 Squares which can be rearranged into squares with the same number of digits.)
 * 144 is the smallest abundant Fibonacci number; (mine) (A074316 Abundant Fibonacci numbers.)
 * 144 is the largest sum-product integer &mdash; the integer that is equal to the sum of its digits times the product of its digits; (planetMath.org) (proof - http://en.wikipedia.org/wiki/Sum-product_number)
 * 144 is the smallest square perimeter of a primitive Pythagorean triangle; (checked the paper referred in the sequence) (from OEIS) (A120089 Square perimeters of primitive Pythagorean triangles.)
 * 144 is the smallest square with internal digits also forming a non-zero square; (from OEIS) (A069701 Squares with internal digits also forming a square > 0.)
 * 144 is the smallest number such that its fifth power is the sum of fewer than five other fifth powers, thus disproving Euler's sum of powers conjecture; (http://euler.free.fr/)
-* 144 is the smallest three-digit number in which the sum of distinct digits of the number equals the sum of its distinct prime divisors (144 = 2<sup>4</sup>*3<sup>4</sup> and 1 + 4 = 2 + 3); [Cramer] checked* 79 is the least positive integer requiring the maximum number of terms, namely 19, to be expressed as a sum of positive fourth powers: A018886, A002804 
+* 144 is the smallest three-digit number in which the sum of distinct digits of the number equals the sum of its distinct prime divisors (144 = 2<sup>4</sup> &times; 3<sup>2</sup> and 1 + 4 = 2 + 3); [Cramer] checked 79 is the least positive integer requiring the maximum number of terms, namely 19, to be expressed as a sum of positive fourth powers: A018886, A002804 
 
 145
 * 145 is the smallest number (besides the trivial cases of 1 and 2) that is the sum of the factorials of its digits: 145 = 1! + 4! + 5!; (The other numbers are 1, 2 and 40585) (wiki) (checked with Mathematica) (A014080 Factorions: equal to the sum of the factorials of their digits.)
@@ -1191,7 +1183,7 @@ NVI When counting in binary with fingers, expressing 132 as 0010000100 results i
 149
 * 149 is the smallest number whose square starts with 3 identical digits: 149<sup>2</sup> = 22201; (checked with Mathematica) A131573, 
 * 149 is the smallest 3-digit prime with distinct nonzero digits such that inserting a zero between any two digits creates a new prime; checked A164329, A215417
-?? 149 is the only known prime in the Smarandache concatenated square sequence: 1, 14, 149, 14916, 1491625, &hellip; There is no prime among the first 5,000 terms of the Smarandache concatenated cube sequence: 1, 18, 1827, 182764; (Both results are due to [Weisstein].) 
+* As of December 2026, 149 is the only known prime in the Smarandache concatenated square sequence (1, 14, 149, 14916, 1491625, &hellip;); AI checked [Weisstein]
 * 149 is the smallest prime which retains the end (unit) digit of its predecessor (139); [Murthy] A031929
 * 149 is the concatenation of the first three perfect squares;
 * 149 is the smallest number that is the sum of proper substrings of its reverse: 149 = 1 + 4 + 9 + 94 + 41; (checked with Mathematica) (mine A121947: Numbers that are sums of proper substrings of its reversal.)
@@ -1234,14 +1226,14 @@ NVI When counting in binary with fingers, expressing 132 as 0010000100 results i
 * 157 is the smallest prime whose binary and ternary representations are also prime when read in decimal; A236537
 * 157 is the smallest prime which is the sum of ten consecutive composite numbers; A151739
 * 157 is the smallest emirp whose binary conversion remains an emirp when read in decimal; A226972
-NS 157 is the smallest irregular prime having an irregularity index of two; [Noe] (confirmed by A073277 Irregular primes with irregularity index two)
+* 157 is the smallest irregular prime with an irregularity index of two; AI checked [Noe] (confirmed by A073277 Irregular primes with irregularity index two)
 * 157 is the smallest multi-digit prime of the form 2<sup>p</sup> + p<sup>3</sup>, where p is prime; checked, 3 also works. A097339
 
 158
 * 158 is the smallest number such that sum of the number and its reverse is a non-palindromic prime: 158 + 851 = 1009 and 1009 is a non-palindromic prime; [Gupta] (mine A130864 Numbers x such that x + reverse of x is a non-palindromic prime.)
 
 159
-* 159 is the smallest number n such that n and its prime factors, in this case 3 and 53, use the same set of digits in binary (100111111 = 11 * 110101); A280967
+* 159 is the smallest number whose binary digits can be rearranged into a nontrivial factorization: 10011111<sub>2</sub> = 11<sub>2</sub> &times; 110101<sub>2</sub>, or 159 = 3 &times; 53; AI checked A280967
 
 160
 * 160 is the sum of the first 3 distinct prime cubes (160 = 2<sup>3</sup> + 3<sup>3</sup> + 5<sup>3</sup>); (trivial) A133530 
@@ -1270,7 +1262,7 @@ NS 157 is the smallest irregular prime having an irregularity index of two; [Noe
 * 164 is the number of idempotent 3 by 3 matrices with elements -1, 0, and 1; A223455
 
 165
-* 165 is the smallest number n such that it is a product of three distinct primes summing to n (165 = 3*5*11); A176877
+* 165 is the smallest product of three distinct primes whose sum is also prime: 165 = 3 &times; 5 &times; 11 and 3 + 5 + 11 = 19; AI checked A176877
 
 166
 * 166 is the smallest three-digit number n such that n! &minus; 1 is prime; A002982
@@ -1289,7 +1281,7 @@ NS 157 is the smallest irregular prime having an irregularity index of two; [Noe
 * 168 is the number of knights move on a chessboard that go up; Number Freak, checked
 * 168 is the number of primes less than 1000; (From OEIS) (checked their coding) (A038812 Number of primes less than 1000n.)
 * 168 is the total number of spots on a set of dominoes (submitted by Ken Knowlton); (checked)
-* 165 is the smallest number with more than one nonzero digit whose cubed digits sum to a cube (1<sup>3</sup> + 6<sup>3</sup> + 8<sup>3</sup> = 729 = 9<sup>3</sup>); A225535
+* 168 is the smallest number with more than one nonzero digit whose cubed digits sum to a cube (1<sup>3</sup> + 6<sup>3</sup> + 8<sup>3</sup> = 729 = 9<sup>3</sup>); A225535
 * 168 is the smallest integer areas of an integer-sided triangle such that the length of its circumradius is a square; A230479
 
 169
@@ -1315,8 +1307,8 @@ NS 157 is the smallest irregular prime having an irregularity index of two; [Noe
 
 172
 * 172 is the number of 3 by 3 binary matrices M such that M<sup>2</sup> is also a binary matrix; A121231
-?? 172 is the only known number equal to the product of the number of primes at most its digit sum and the prime indexed by its digit product: 172 = &pi;(1 + 7 + 2) &times; prime(1 &times; 7 &times; 2) = 4 &times; 43; Note that 172 is the only known number (less than 20000000) with this property [Firoozbakht] AI checked
-There will be 172 Fridya the 13ths in the twenty-first century; Number Freak
+* As of December 2026, 172 is the only known number equal to the product of the number of primes at most its digit sum and the prime indexed by its digit product: 172 = &pi;(1 + 7 + 2) &times; prime(1 &times; 7 &times; 2) = 4 &times; 43; Note that 172 is the only known number (less than 20000000) with this property [Firoozbakht] AI checked
+* 172 is the number of Fridays the 13th in the twenty-first century; AI checked Number Freak
 
 173
 * 173 is the smallest prime inconsummate number, that means that no number n is 173 times n's digit sum; A130338
@@ -1364,12 +1356,12 @@ There will be 172 Fridya the 13ths in the twenty-first century; Number Freak
 * 183 is the smallest number n so that n concatenated with n+1 is square (183184 = 428<sup>2</sup>); (checked with Mathematica) (A030465 n concatenated with n+1 is a square.)
 
 184
-* 184 is the smallest number n such that n and n<sup>2</sup> in ternary have the same digits in the same proportion: 184<sub>3</sub> = 20211 and 184<sup>2</sup><sub>3</sub> = 1201102221; A061657
-* 184 is the smallest number that can be written as q &times; p q + r &times; p r, where p, q and r are distinct primes (184 = 3 &times; 23 + 5 &times; 25); [Thoms] checked
+* 184 is the smallest number n greater than 1 such that n and n<sup>2</sup> in ternary have the same digits in the same proportion: 184<sub>3</sub> = 20211 and 184<sup>2</sup><sub>3</sub> = 1201102221; A061657
+* 184 is the smallest number of the form q &times; p<sup>q</sup> + r &times; p<sup>r</sup>, where p, q, and r are distinct primes: 184 = 3 &times; 2<sup>3</sup> + 5 &times; 2<sup>5</sup>; AI checked [Thoms] checked
 
 185
 * 185 is the smallest composite number whose binary representation reads as a decimal prime; A156059
-* There are exactly 185 mountain primes with 5 digits (digits going up, up, down, down); [Kulsha] checked
+* There are 185 five-digit primes whose digits strictly increase to the middle digit and then strictly decrease; AI checked [Kulsha] checked
 * 185 is the smallest number that has 5 different partitions into 3 parts with the same product; checked submitted A356729
 
 186
@@ -1488,10 +1480,10 @@ There will be 172 Fridya the 13ths in the twenty-first century; Number Freak
 
 211
 * 211 is the number of primes that can appear on a 24-hour digital clock starting from 00:00 up to 23:59 (verified by Christopher Heckman); [De Geest] 
-NS 211 is the smallest artiad; (from OEIS May 2007) (A001583 Artiads. Artiads are equivalent to the primes p = 1 mod 5 for which Fibonacci((p-1)/5) is divisible by p. ) (the word artiad is not common and means even)
+* 211 is the smallest prime p of the form 5n + 1 that divides the n<sup>th</sup> Fibonacci number, with F<sub>1</sub> = F<sub>2</sub> = 1. Such primes are called artiads. For 211, n = 42 and F<sub>42</sub> = 211 &times; 1269736; AI checked (from OEIS May 2007) (A001583 Artiads. Artiads are equivalent to the primes p = 1 mod 5 for which Fibonacci((p-1)/5) is divisible by p. ) (the word artiad is not common and means even)
 * 211 is the smallest prime p such that sum of even digits of p equals sum of odd digits of p; (checked Mathematica coding in OEIS) (A076167 Primes p such that sum of even digits of p equals sum of odd digits of p.)
 * 211 is the smallest prime isolated from neighboring primes by more than 10; A137872
-* 211 is the smallest home prime that is home to three primes; A118756
+* 211 is the smallest home prime that is home to exactly three numbers; A118756
 
 212
 * 212 is the smallest even three-digit integer n such that n divided by the product of its digits is prime; [Patterson] (checked) A001103
@@ -1499,8 +1491,8 @@ NS 211 is the smallest artiad; (from OEIS May 2007) (A001583 Artiads. Artiads ar
 * 212 is the smallest palindromic number with sum of digits prime and number of prime digits prime; (from OEIS May 2007) (trivial) (A093807 Palindromic numbers with property that sum of digits is prime and number of prime digits is prime.)
 
 215
-* 215 is the smallest number n such that its sum of digits cubed is the reversal of n (excluding powers of 10); checked (A085754 Numbers n such that (digital sum of n)^3 = reversal of n. (Powers of 10 excluded.))
-* 215 is the number of unordered sets of four integers, such that their reciprocals sum to 1; A002967
+* 215 is the smallest number n such that its sum of digits cubed is the reversal of n (excluding powers of 10); checked (A085754 Numbers n such that (digital sum of n)<sup>3</sup> = reversal of n. (Powers of 10 excluded.))
+* 215 is the number of ordered sets of four positive integers, such that their reciprocals sum to 1; A002967
 
 216
 * 216 is the smallest untouchable number which is also a cube; [Gupta] (checked) A121683
@@ -1509,7 +1501,7 @@ NS 211 is the smallest artiad; (from OEIS May 2007) (A001583 Artiads. Artiads ar
 * 216 is the the number of colors in the Netscape Web-safe color palette;
 * 216 is the smallest magic product of a 3 by 3 multiplicative magic square; (http://www.multimagie.com/English/Multiplicative.htm) (A111029 Magic products of 3 X 3 multiplicative magic squares.)
 * 216 is the smallest abundant cube; (mine A124581 Abundant cubes.)
-* 216 is the smallest number that is a sum of distinct positive cubes in more than one way (216 = 27+64+125 = 125+64+27); A265845 (A003998 Sum of distinct positive cubes in more than one way.) repetitive with above
+* 216 is the smallest number expressible as a sum of distinct positive cubes in more than one way, allowing a single cube as one representation: 216 = 6<sup>3</sup> = 3<sup>3</sup> + 4<sup>3</sup> + 5<sup>3</sup>; AI checked A265845 (A003998 Sum of distinct positive cubes in more than one way.) repetitive with above
 * 216 is the smallest cube that is also a sum of several consecutive cubes: 216 = 27+64+125; (checked with Mathematica) (submitting a sequence) overlap with above.
 * 216 is the smallest number with more abundant divisors than deficient divisors; A335544
 * 216 is the smallest volume of an integer-sized brick that has the same surface area as volume; A230400
@@ -1535,7 +1527,7 @@ NS 211 is the smallest artiad; (from OEIS May 2007) (A001583 Artiads. Artiads ar
 * If you deal 2 cards from a single deck of 52 cards, you have a 1 in 221 chance of getting 2 aces; checked
 
 222
-NT Considering a standard digital clock starting from 01:00 going up to 12:59 (AM as well as PM), the exact number of 'prime times' in one standard day (two times 111 primes); [Patterson] it has to be 360
+* 222 is the number of 'prime times' in a 24-hour day on a 12-hour digital clock, where a time is prime if removing the colon gives a prime number; AI checked [Patterson] it has to be 360
 * 222 is the smallest number with three prime digits; (from OEIS May 2007) (trivial) (A092625 Numbers with three prime digits.)
 
 223
@@ -1584,7 +1576,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 232 can be expressed using the first two prime numbers as 2<sup>3</sup>(2 + 3<sup>3</sup>); checked
 
 233
-?? 233 is the only known multidigit Fibonacci prime whose digit sum is a Fibonacci number: 2 + 3 + 3 = 8; [Russo] AI checked
+* As of December 2026, 233 is the only known multidigit Fibonacci prime whose digit sum is a Fibonacci number: 2 + 3 + 3 = 8; [Russo] AI checked
 * 233 is the smallest number with the property that it and its neighbors can be written as a sum of 2 squares, and therefore can be the hypotenuse of a Pythagorean triangle; (checked Mathematica coding in the OEIS) (A064715 Smallest member of triple of consecutive numbers each of which is the sum of two different squares, and is therefore the hypotenuse of a Pythagorean triangle.)
 * 233 is the number of maximal planar graphs with ten vertices; wiki
 
@@ -1615,7 +1607,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * The most special root system E<sub>8</sub> has 240 root vectors; wiki
 * 240 is the largest side of the smallest Euler brick;
 * Soma cube has 240 solutions;
-* There 240 mountain numbers (digits go up then down) with 3 digits; checked.
+* There are 240 three-digit numbers whose middle digit is greater than both other digits; AI checked, checked.
 * 240 is the number of ways to color a cube in at most 4 colors (up to rotations); A047780
 
 241
@@ -1638,7 +1630,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 243 is the only 3-digit number that is a fifth power; trivial
 
 244
-* 244 is the smallest number (besides 2) that can be written as the sum of two positive squares or the sum of two positive fifth powers; checked
+* 244 is the smallest number (besides 2) that can be written as both the sum of two positive squares and the sum of two positive fifth powers; checked
 * 244 is the middle face diagonal of the smallest Euler brick;
 
 245
@@ -1692,7 +1684,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 256 is the smallest semiprime power of a semiprime; A114850
 
 257
-?? 257 is the largest known prime of the form n<sup>n</sup> + 1: 257 = 4<sup>4</sup> + 1; (p.c.) AI checked, also 2 and 5.
+* As of December 2026, 257 is the largest known prime of the form n<sup>n</sup> + 1: 257 = 4<sup>4</sup> + 1; (p.c.) AI checked, also 2 and 5.
 * 257 is the smallest three-digit prime with distinct prime digits; [Moore] (I checked) A100633
 * 257 is the smallest number whose product of digits is 5 times the sum of the digits; (from OEIS May 2007) (A062382 Numbers whose product of digits is 5 times the sum of the digits.)
 
@@ -1710,11 +1702,11 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 263 is the smallest prime such that it stays prime after adding or subtracting its largest digit; A245877
 * 263 is the smallest prime for which the sum of reciprocals of nonzero digits equals 1; A239685
 * 263 is the only prime p such that p!! has p digits; [Firoozbakht] checked, all numbers are 1,261, 262, 263, 264, and 265
-?? 263 is the largest known prime whose square is strobogrammatic: 263<sup>2</sup> = 69169; AI checked
+* As of December 2026, 263 is the largest known prime whose square is strobogrammatic: 263<sup>2</sup> = 69169; AI checked
 * 263 is the smallest prime base 10 that is never prime in any smaller base expansions interpreted as decimal numbers; checked that it is also composite in base 1 (from OEIS May 2007) (A052033 Primes base 10 that are never primes in any smaller base b, 2<=b<10, expansions interpreted as decimal numbers.)
 
 264
-* 264 is the largest known number whose square is undulating: 264<sup>2</sup> = 69696; (checked with Mathematica up to 1,000,000) (A122875 Numbers whose squares are undulating.)
+* 264 is the largest number whose square is undulating: 264<sup>2</sup> = 69696; AI checked A122875 A016073 (proved by David Moews, No more undulating squares, 1998)
 * 264 is the smallest multidigit number that is the sum of its digit into the first or fourth power (264 = 2<sup>1</sup> + 6<sup>1</sup> + 4<sup>4</sup>); A195672
 
 265
@@ -1904,7 +1896,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 314 is the smallest number for which squaring doubles the number of occurrences of each digit in its balanced ternary representation; A257867 Nonnegative integers n such that in balanced ternary representation the number of occurrences of each trit doubles when n is squared. AI checked
 
 315
-* 315 is the magic constant of a 5-by-5 magic cube. By the way, such a cube was discovered only in 2013, and smaller magic cubes, except for the trivial one, do not exist; https://mathworld.wolfram.com/news/2003-11-18/magiccube/
+* 315 is the magic constant of a normal perfect magic cube of order 5. The first such cube was discovered in 2003, and no nontrivial perfect magic cube has smaller order; AI checked
 * 315 is the smallest n such that &phi;(n-1) + &phi;(n+1) = &sigma;(n)/2; (from OEIS May 2007) (A076648 phi(n-1) + phi(n+1) = 1/2 sigma(n).)
 * 315 is the smallest not squarefree order of a cyclotomic polynomial containing a coefficient with an absolute value greater than one; A256575 A013590 
 * 315 is the smallest odd number such that its sum of divisors is larger than the sums of divisors of its neighbors; A323380
@@ -1934,7 +1926,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 323 is the the smallest palindrome which is the product of two twin primes (17 * 19); [Russo] (checked)
 * 323 is the smallest Fibonacci pseudoprime; (from OEIS May 2007) (A081264 Fibonacci pseudoprimes:)
 * 323 is the smallest palindrome that is not divisible by any of its digits; from OEIS May 2007) (A082947 Palindromes not divisible by any of their digits.)
-* 323 is the smallest palindromic brilliant number whose number of ones in binary ones is also; (from OEIS May 2007) (A121209 Palindromic brilliant numbers whose number of binary ones is also brilliant.) AI checked
+* 323 is the smallest palindromic brilliant number whose number of ones in binary is also brilliant; AI checked A121209 (from OEIS May 2007)
 * 323 is the smallest palindrome without palindromic proper divisors except 1; A257973
 
 324
@@ -1975,7 +1967,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * There are 333 septahexes (or polyhexes with seven cells); A000228
 
 335
-* It is conjectured that there are 335 integers n such that n<sup>2</sup> has no three consecutive identical digits; 
+* It is conjectured that there are 335 integers n such that 2<sup>n</sup> has no three consecutive identical digits; 
 * 335 is the smallest number n such that the n-th odd composite number is 3n; A252995
 
 336
@@ -2002,7 +1994,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 
 343
 * 343 is the smallest cube which is not the sum of three squares; A134738
-* 343 is the smallest economical palindrome (A number n is said to be economical if the prime power factorization of n can be written with no more digits than n itself); (from OEIS May 2007) (A047739 Economical palindromes.)
+* 343 is the smallest economical palindrome (A number n is said to be economical if the prime power factorization of n can be written with fewer digits than n itself); (from OEIS May 2007) (A047739 Economical palindromes.)
 
 344
 * 344 is the smallest number that is the sum of two and also the sum of three positive cubes; (344=343+1=64+64+216) (from OEIS May 2007) (A085336 Numbers which are sums of two and also sums of three cubes.)
@@ -2019,10 +2011,11 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 348
 * 348 is the smallest number n such that the smallest pseudoprime (larger than n) to base n is a Carmichael number; A293512
 * 348 is the smallest number that starts a sequence of four consecutive even abundant numbers; A231089
-* 348 is the smallest number whose fifth power contains the same set of digits as another fifth power; 133208
+* 348 is the smallest number whose fifth power contains the same set of digits as another fifth power; A133208
 
 349
 * 349 is the largest number whose prime count equals the sum of the prime counts of its digits raised to powers 1, 2, 3, &hellip; from left to right: &pi;(349) = &pi;(3)<sup>1</sup> + &pi;(4)<sup>2</sup> + &pi;(9)<sup>3</sup> = 70, where &pi;(n) counts the primes at most n; [Firoozbakht] pi is a prime-counting function.
+
 350
 * 350 is the smallest number n such that prime(n) contains a substring 2357 of all the prime digits in order; A295708
 * 350 is the smallest number n where n, n+1, and n+2 are all products of four or more primes; checked. two parameters.
@@ -2030,16 +2023,19 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 351
 * 351 is the numeric value of all the letters of the English alphabet together; 
 * 351 is the smallest number whose absolute difference from a triangular number is never a prime; A292990
+
 352
 * 352 is the only number consisting of three distinct prime digits such that the concatenation of the first and the third digits equals the third digit raised to the power of the second (32 = 2<sup>5</sup>); [Raffill] checked
 * 352 is the maximum number of teeth a football team may have on the field (submitted by Ken Knowlton);
+
 353
 * 353 is the smallest multidigit palindromic prime whose digits are all prime; [Gupta] (easy) (A058375 Palindromic primes with just two distinct prime digits.)
 * 353 is the smallest number whose 4th power can be written as the sum of four positive 4th powers (353<sup>4</sup>=30<sup>4</sup>+120<sup>4</sup>+272<sup>4</sup>+315<sup>4</sup>); A003294 [Russo] 
 * 353 is the smallest convenience store prime: prime of the form |7<sup>n</sup> - 2<sup>11</sup>|; (from OEIS May 2007) (A122718 Convenience store primes or prime of the form abs(7^n - 2^11).)
+
 354
 * 354 is the smallest number whose first two digits are distinct primes and whose third digit is the arithmetic mean of the first two; [Raffill] (trivial)
-* 354 is the sum of the first 4 non-negative 4<sup>th</sup> powers; (checked) (A000538 Sum of fourth powers: 0^4+1^4+...+n^4. )
+* 354 is the sum of the first four positive 4<sup>th</sup> powers; (checked) (A000538 Sum of fourth powers: 0^4+1^4+...+n^4. )
 * 354 is the sum of the absolute value of the coefficients of Conway's polynomial in the Look-and-See sequence; wiki 
 
 358
@@ -2049,7 +2045,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 360 is the number of degrees in a circle;
 * 360 is the largest number out of two (the other being 36) that have the same number of letters in its Roman representation as its double, triple, quadruple, quintuple, sextuple and septuple;
 * 360 is the smallest number with three distinct exponents in its prime factorization; A323024
-* 360 is the smallest number which is a product of three positive integers with a minimal sum in more than one way (360 = 5*8*9 = 6*6*19, with the minimal sum of 22); A112536
+* 360 is the smallest number which is a product of three positive integers with a minimal sum in more than one way (360 = 5 &times; 8 &times; 9 = 6 &times; 6 &times; 10, with the minimal sum of 22); A112536
 * 360 is the smallest light number: the average of its divisors does not exceed the average of all divisors of smaller numbers, counting each divisor once for every number it divides; (from OEIS May 2007) (A048978 Light numbers, those whose mean sum of divisors <= mean running sum of divisors of all previous n.)
 * 360 is the largest integer n for which the number of primes less than or equal to n equals n/5; checked
 
@@ -2093,15 +2089,15 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 370
 * 370 is the smallest sum of two primes squares that is also a sum of two primes cubes (370 = 3<sup>2</sup>+19<sup>2</sup> = 3<sup>3</sup>+7<sup>3</sup>); A283359
 * 370 is the smallest non-repdigit number that is the average of the numbers formed by all permutations of its digits (370 = (073+037+307+370+703+730)/6); A160818
-* 370 is one of four numbers that equals the sum of the cubes of its digits: 370 = 3<sup>3</sup> + 7<sup>3</sup> + 0<sup>3</sup>;
+* 370 is one of five positive numbers that equals the sum of the cubes of its digits: 370 = 3<sup>3</sup> + 7<sup>3</sup> + 0<sup>3</sup>;
 
 371
 * 371 is the only three-digit number that equals its reverse in hexadecimal; A133377 Complete list of decimal numbers that when converted to hexadecimal produce the mirror image of the original number.
-* 371 is one of four numbers that equals the sum of the cubes of its digits: 371 = 3<sup>3</sup> + 7<sup>3</sup> + 1<sup>3</sup>;
+* 371 is one of five positive numbers that equals the sum of the cubes of its digits: 371 = 3<sup>3</sup> + 7<sup>3</sup> + 1<sup>3</sup>;
 
 373
 * 373 is the greatest prime such that all substrings are prime; A213301
-* 373 is the largest and only palindromic prime with all substrings prime; [Bakker] (p.c.) (easy to see that it needs to have an odd number of digits and those digits should be 3 or 7 and they should alternate, then check the table)
+* 373 is the largest and only palindromic prime with all proper substrings prime; [Bakker] (p.c.) (easy to see that it needs to have an odd number of digits and those digits should be 3 or 7 and they should alternate, then check the table)
 * 373 is the smallest prime whose cube is interprime (interprime number is the average of two successive primes 373<sup>3</sup> = 51895117 with surrounding primes 51895093 and 51895141); A248799
 * 373 is the smallest prime that can be written as a sum of squares of five consecutive primes; A133559
 
@@ -2124,7 +2120,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 
 379
 * 379 is the smallest prime that is the sum of 15 consecutive primes; A161612
-* 379 is the smallest home prime that is home to four primes; A118756
+* 379 is the smallest home prime that is home to exactly four numbers; A118756
 * 379 is the smallest multidigit prime with distinct digits whose largest digit equals the largest digit of its digit sum: 3 + 7 + 9 = 19; AI checked
 
 383
@@ -2136,13 +2132,14 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 383 = prime(3*8*3) + &phi;(3*8*3). Note that 383 is the smallest prime with this property; [Firoozbakht] A164323
 
 384
-* 384 is the smallest number that together with its fourth power is the sum of two twin primes (384 = 191+193 and 384<sup>3</sup> = 147456 = 73727+73729); A212430
+* 384 is the smallest number such that it and its fourth power are both sums of twin primes: 384 = 191 + 193 and 384<sup>4</sup> = 10871635967 + 10871635969; AI checked A212430
 
 385
 * 385 is the sum of the first 10 squares;
 
 387
 * 387 is the smallest number that can be split into number a and b so that a<sup>b</sup> ends with itself (3<sup>87</sup> ends with 853387); A273383
+
 389
 * 389 is the smallest prime with the digit sum of 20; (from OEIS May 2007) (A106760 Primes with digit sum = 20.)
 * 389 is the smallest prime hypotenuse of a Pythagorean triangle such that the sum of its legs is a cube; A282381 checked
@@ -2154,6 +2151,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 
 392
 * 392 is the smallest Achilles number which is coprime to the sum of its divisors (Achilles numbers are powerful but not perfect powers); A248022
+
 393
 * 393 is the smallest semiprime formed by inserting a semiprime between the its own ordered factors (insert 9 between 9's factors 3 and 3; A227942
 
@@ -2180,6 +2178,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 403 is the smallest product of two different primes which are reverses of each other; (13 * 31) (A083815 Semiprimes whose prime factors are distinct and the reversal of one factor is equal to the other.)
 * 403 is the smallest semiprime that is the floor of e<sup>n</sup> (achieved for n=6); A117836
 * 403 is the smallest non-palindrome whose square is the product of a number and its reverse (403<sup>2</sup> = 162409 = 169 * 961); A325151 A207373 
+
 404
 * 404 is the HTTP status code for "file not found", perhaps the most famous HTTP status code of all;
 
@@ -2188,7 +2187,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 * 405 is the smallest number with 10 odd divisors; A267893
 
 407
-* 407 is the largest number that is the sum of the cubes of its digits: 407 = 4<sup>3</sup> + 0<sup>3</sup> + 7<sup>3</sup>;; (checked with Mathematica) (A046197 Fixed points for operation of repeatedly replacing a number by the sum of the cubes of its digits.)
+* 407 is the largest number that is the sum of the cubes of its digits: 407 = 4<sup>3</sup> + 0<sup>3</sup> + 7<sup>3</sup>; (checked with Mathematica) (A046197 Fixed points for operation of repeatedly replacing a number by the sum of the cubes of its digits.)
 
 408
 * 408 is the number of prime minutes in a day; checked 
@@ -2224,7 +2223,7 @@ NT Considering a standard digital clock starting from 01:00 going up to 12:59 (A
 
 421
 * 421 is the smallest prime formed by the powers of two in logical order from right to left; [Luhn] 
-NS All integers ever tested in the Collatz problem eventually ends in the sequence 4-2-1; period? Hail?
+* As of December 2026, every number tested in the Collatz problem has eventually entered the repeating cycle 4 &rarr; 2 &rarr; 1; AI checked
 * 421 is the smallest prime formed by the concatenation n<sup>2</sup>, n, and 1; (trivial) (not very interesting) (A068701 Primes in the concatenation n^2, n, and 1.)
 * 421 is the earliest 3-digit prime in the decimal expansion of square root of 2; 
 
@@ -2243,7 +2242,8 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 432 is the smallest number such that, in its prime factorization, the product of the exponents equals the sum of the prime factors and exponents; A231231
 
 433
-* 433 is the sum of the first five cubes and also a prime number; A193141
+* 433 is the smallest prime that is a sum of five distinct positive cubes: 433 = 1<sup>3</sup> + 3<sup>3</sup> + 4<sup>3</sup> + 5<sup>3</sup> + 6<sup>3</sup>; AI checked A193141
+
 434
 * 434 is the smallest number other than a twin prime such that &sigma;(n) + 2 = &sigma;(n+2); (checked with Mathematica) (A050507 Solutions to sigma(x)+2=sigma(x+2) other than the smaller of twin primes.)
 
@@ -2252,7 +2252,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 438
 
 439
-* 439 is the smallest prime for which inserting the same digit between every pair of digits never yields another prime (40309, 41319, 42327, 43339, 44349, 45359, 46369, 47379, 48389, and 49399 are all composite); (A050805 Inserting any digit between adjacent digits of prime p never yields another prime.)
+* 439 is the smallest prime for which inserting the same digit between every pair of digits never yields another prime (40309, 41319, 42329, 43339, 44349, 45359, 46369, 47379, 48389, and 49399 are all composite); (A050805 Inserting any digit between adjacent digits of prime p never yields another prime.)
 * 439 the smallest prime p such that the sum of three consecutive prime numbers, beginning with p, is a cube; A210205
 
 440
@@ -2271,8 +2271,8 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 444
 * The diagonals of a regular dodecagon divide it into 444 regions; A007678
-* 444 is the smallest number n such that n<sup>n</sup> is prime; checked Note that 444 is the only known number m such that m^m + 5 is prime [Firoozbakht] 
-?? 444 is the largest known n for which there is exactly one way, ignoring order, to choose n numbers whose sum equals their product. The solution consists of 442 ones, 2, and 444; AI checked
+* 444 is the smallest number n such that n<sup>n</sup> + 5 is prime; checked Note that 444 is the only known number m such that m^m + 5 is prime [Firoozbakht] 
+* As of December 2026, 444 is the largest known n for which there is exactly one way, ignoring order, to choose n numbers whose sum equals their product. The solution consists of 442 ones, 2, and 444; AI checked
 
 448
 * 448 is the number of triangular polyominoes with 10 cells; A000577
@@ -2284,7 +2284,8 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 449 is the smallest prime number whose individual digits are composite perfect squares; [Thoms] (A020466 Primes that contain digits 4 and 9 only.)
 * 449 is the earliest 3-digit prime to appear in the decimal expansion of &pi;<sup>2</sup>/6; A105376
 * 449 is the smallest prime with semiprime digits (4, 6, 9); A107666
-* 449 is the smallest prime such that the sum of the squares of its digits equals the sum of the squares of the digits of its index (449 is the 87nd prime and the sum of the squares of digits of both is 113); 
+* 449 is the smallest prime such that the sum of the squares of its digits equals the sum of the squares of the digits of its index (449 is the 87th prime and the sum of the squares of digits of both is 113); 
+
 450
 * 450 is the smallest number whose factorial is greater than 10<sup>1000</sup>; wiki
 
@@ -2300,7 +2301,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 459
 * 459 is the smallest number n such that if you subtract it from its reversal you get a natural number with the same digits as n: 954 - 459 = 495; (checked with Mathematica) (mine A121970 Numbers n such that if you subtract n from its reversal you get a positive number with the same digits as n.)
 * 459 is the smallest number such that the product of its digits is 10 times their sum; (checked with Mathematica) (A062043 Numbers for which the product of the digits is 10 times their sum.) (mine A124694: Sets of digits such that the product of the digits is 10 times the sum of the digits. Each set is arranged as a number with nondecreasing digits.)
-* 459 is the smallest number such that the average of primes of itself and its successor is the same; A227754
+* 459 is the smallest number n such that n and n + 1 have the same average of their distinct prime divisors: (3 + 17)/2 = (2 + 5 + 23)/3 = 10; AI checked A227754
 * 459 is the smallest 3-digit number n such there exist to other 3-digit numbers with the sum of n and so that all three numbers collectively use digits 1 through 9 once: 459 = 173 + 286; A286845
 * 459 is the smallest solution to x + &phi;(x) = &sigma;(x)/2; A099650
 
@@ -2324,7 +2325,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 469
 
 473
-?? 473 is the largest known number whose square and fourth power have no decimal digits in common: 473<sup>2</sup> = 223729 and 473<sup>4</sup> = 50054665441; AI checked
+* As of December 2026, 473 is the largest known number whose square and fourth power have no decimal digits in common: 473<sup>2</sup> = 223729 and 473<sup>4</sup> = 50054665441; AI checked
 * 473 is the smallest brilliant number that has a brilliant 10's complement (527) such that their concatenation (473527) is prime; A084629
 
 477
@@ -2396,8 +2397,10 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 504 is the smallest sum of numbers in an amicable pair; A161005
 * 504 is the smallest number with two pairs of divisors that multiply to the number itself and are reverses of each other (504 = 42*12 = 24*21); A228164
 * 504 is the smallest number such that the digits of &sigma;(n) are a permutation of the digits of &sigma;(n)-n; A277114
+
 505
 * 505 is the magic constant for a magic square of order 10; A006003
+
 509
 * 509 is the smallest cyclops Sophie-Germain prime; A183058
 * 509 is the smallest number such that itself and its square (259081) have a zero as the smallest digit and 9 as the largest digit; A256709
@@ -2458,7 +2461,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 532 is the smallest n such that both n and n+2 are nontotients and noncototients; A333102 A333100 A333101 
 
 534
-?? 534 is conjectured to be the smallest starting number for which iterating n &mapsto; &phi;(&sigma;(n) + &phi;(n)) never reaches a fixed point, where &phi; is Euler's totient function and &sigma; is the sum-of-divisors function; (A077085 Initial values such that if A077080()=Phi[Sigma()+Phi()] is started at these numbers then the sequence does not converge.) AI checked
+* As of December 2026, 534 is conjectured to be the smallest starting number for which iterating n &mapsto; &phi;(&sigma;(n) + &phi;(n)) never reaches a fixed point, where &phi; is Euler's totient function and &sigma; is the sum-of-divisors function; (A077085 Initial values such that if A077080()=Phi[Sigma()+Phi()] is started at these numbers then the sequence does not converge.) AI checked
 
 535
 * 535 is the smallest multidigit palindrome n such that &phi;(n) is also a palindrome (&phi;(535) = 424); (A067723 Nontrivial palindromes n such that phi(n) is also a palindrome)
@@ -2482,6 +2485,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 543
 * 543 is the smallest integer square root of the form &sigma;(2m<sup>2</sup>) for some integer m; A163764 checked
 * 543 is the smallest number that can be written in descending order as a concatenation of twin primes and their average; trivial A268146
+
 545
 * 545 is the smallest multidigit palindrome obtained by summing consecutive primes raised to the same primes in reverse order: 545 = 2<sup>7</sup> + 3<sup>5</sup> + 5<sup>3</sup> + 7<sup>2</sup>; [Gevisier] (p.c.) (2^2 works)
 
@@ -2543,7 +2547,6 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 573 is the smallest number n such that the heptagonal numbers with indices n, n+1, and n+2 sum to a pentagonal number; A252115
 
 574
-* 574 is the smallest number n such that &phi;(n) = &sigma;(k) - &sigma;(k-1); A066154
 * 574 is the smallest solution n to the equation &phi;(n) = &sigma;(n) &minus; &sigma;(n &minus; 1); (A066154 Solutions n to the equation EulerPhi(n) = sigma(n) - sigma(n - 1).)
 
 575
@@ -2586,12 +2589,12 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 588 is the first century with three prime years; A186311
 
 590
-* 590 is the smallest number n such that n concatenated with n+2 gives the product of two consecutive numbers (590592 = 768*760); A116170
+* 590 is the smallest number n such that n concatenated with n+2 gives the product of two consecutive numbers (590592 = 768 &times; 769); A116170
 * 590 is the only three-digit number n such that n ones plus n is prime; A108468 checked
 * 590-th prime is the smallest followed by a gap (distance to next larger prime) of 30; A320713
 
 594
-* 594 = 1<sup>5</sup> + 2<sup>9</sup> + 3<sup>4</sup>: it is the smallest number n not counting 1 that is equal to the sum of ascending integers raised to nth digits powers; (Uniqueness??) (A035138 Equal to the sum of ascending numbers raised to its digits powers.)
+* 594 = 1<sup>5</sup> + 2<sup>9</sup> + 3<sup>4</sup>: it is the smallest number n not counting 1 that is equal to the sum of ascending integers raised to nth digits powers; (A035138 Equal to the sum of ascending numbers raised to its digits powers.)
 * 594 is the smallest number expressible as a sum of three nonzero squares in exactly ten ways, ignoring order; (A025330 Numbers that are the sum of 3 nonzero squares in exactly 10 ways.)
 
 595
@@ -2656,7 +2659,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 630
 * 630 is the smallest integer that can be expressed as a product of triangular numbers in 3 different ways; (A110904 Integers that can be expressed as a product of triangular numbers in 3 different ways.)
-* 630 is the difference between the first two abundant numbers; A333503
+* 630 is the difference between the first two odd abundant numbers; A333503
 
 631
 * 631 is the smallest prime formed by reverse concatenation of three consecutive triangular numbers; (checked) (A105305 Primes formed by reverse concatenation of 3 consecutive triangular numbers.)
@@ -2673,7 +2676,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 641
 * 641 is the smallest prime factor of 2<sup>(2<sup>5</sup>)</sup>+1; (too special) checked
-* 641 is the smallest prime that remains prime after two applications of the following operation: replacing each digit d with d copies of the digit d (prime 641 to prime 66666644441, then to prime 66666666666666666666666666666666666644444444444444441; [Honaker]. (p.c.) (A057692 Smallest prime which produces exactly n+1 different primes after n applications of the A057628 transform.)
+* 641 is the smallest prime that remains prime after each of two successive applications of the rule replacing every decimal digit d with d copies of itself, with all three primes distinct; AI checked [Honaker] A057692
 
 645
 * 645 is the largest number n for which 1 + 2 + &hellip; + n = 1<sup>2</sup> + 2<sup>2</sup> + &hellip; + k<sup>2</sup> for some number k. Here k = 85, and both sums equal 208335; AI checked
@@ -2753,6 +2756,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 682
 * 682 is the smallest number whose base-2 representation has exactly 10 runs (682 is binary is 1010101010); A043577
+
 683
 * 683 is the smallest prime p such that p-3 and p+3 are divisible by a cube; (A089201 Primes p such that p-3 and p+3 are divisible by a cube.)
 * 683 is the smallest prime that has the correct parity but cannot be reached from 2 in William Paulsen's prime number maze; (A065123 Primes which, although they have correct parity, are not in the prime number maze.) primes are connected if the Hamming distance between their binary representation is 1. It seem they might have an extra restriction that the leading digits can't be too far apart. AI checked
@@ -2787,7 +2791,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 694 is the smallest pandigital number in base 5: 694 is written as 10234 in base 5 and contains all the possible digits; (checked) A031946
 
 696
-* 696 is the smallest square that is formed by 3 squares that overlap by 1 digit (696<sup>2</sup> = 484416); A048426
+* 696 is the smallest number whose square is formed from three squares, each at least two digits long and with no leading or trailing zeros, overlapping successively by one digit: 696<sup>2</sup> = 484416, with subsquares 484, 441, and 16; AI checked A048426
 
 697
 * 697 is the smallest 12-hyperperfect number; (A028500 12-hyperperfect numbers: n=12(sigma(n)-n-1)+1.)
@@ -2859,18 +2863,17 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 727
 * 727 is the smallest odd prime which can be represented as the sum of a cube and its reverse (727 = 512 + 215); [Gupta] submitted A345742
 * 727 is the smallest prime whose square (528529) is a concatenation of two successive numbers; [De Geest] (p.c.) checked A030467
-* 727 is the smallest prime of the form n<sup>3</sup> - 2; (A038600 Primes of form n^3-2)
+* 727 is the smallest prime of the form n<sup>3</sup> - 2; (A038600 Primes of form n^3-2) A259237
 * 727 is the smallest palindromic prime that encloses the first prime: 2; A084412
 * 727 is the smallest prime arithmetic mean of ten consecutive primes; A123096
-* 727 is the smallest prime that is two less than a cube; A259237
 * 727 is the smallest prime such that none of its four closest neighbors are squarefree; A153215
 
 728
 * Consecutive Smith numbers are called Smith brothers: 728 is the smaller brother of the smallest pair of Smith brothers; (checked) (A050219 Smaller of Smith brothers.)
 * 728 is the smallest number n where n and n+1 are both products of 5 or more primes; checked submitted A345744
-* 728 is the smallest Fermat-near-miss number: it differs by 1 from a cube and it is a sum of two cubes; (A050790 Consider the Diophantine equation x^3+y^3=z^3-1 (x<y<z) or 'Fermat near misses'. Arrange solutions by increasing values of z. Sequence give values of x^3+y^3=z^3-1.)
+* 728 is the smallest Fermat-near-miss number: it differs by 1 from a cube and it is a sum of two cubes; (A050790 Consider the Diophantine equation x^3+y^3=z^2-1 (x<y<z) or 'Fermat near misses'. Arrange solutions by increasing values of z. Sequence give values of x^3+y^3=z^3-1.)
 * 728 is the smallest number that is the sum of two (possibly negative) cubes in at least 3 ways, in other words it is the third cabtaxi number; (A051383 Sum of two (possibly negative) cubes in at least 3 ways.)
-* 728 is the smallest product of three positive integers (8,7,13) giving a solution to the Diophantine equation x<sup>3</sup> &minus; y<sup>3</sup> = z<sup>3</sup>; (A085479 Product of three solutions of the Diophantine equation x^3 - y^3 = z^2.) 
+* 728 is the smallest product of three positive integers (8,7,13) giving a solution to the Diophantine equation x<sup>3</sup> &minus; y<sup>3</sup> = z<sup>2</sup>; (A085479 Product of three solutions of the Diophantine equation x^3 - y^3 = z^2.) 
 * 728 is the smallest number n with property that n and 2n are sums of two distinct positive cubes (728 = 6<sup>3</sup> + 8<sup>3</sup> and 1456 = 5<sup>3</sup> + 11<sup>3</sup>); A191345
 
 729
@@ -2887,17 +2890,16 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 729 is the only three-digit sixth power;
 
 730
-* There are 739 connected bipartite graphs with nine vertices; A005142
+* There are 730 connected bipartite graphs with nine vertices; A005142
 
 731
-* 731 is the smallest number whose sixth power contains the same set of digits as another sixth power; 133208
+* 731 is the smallest number whose sixth power contains the same set of digits as another sixth power; A133208
 
 732
 * 732 can be expressed as 1<sup>7</sup> + 2<sup>6</sup> + 3<sup>5</sup> + 4<sup>4</sup> + 5<sup>3</sup> + 6<sup>2</sup> + 7<sup>1</sup>; checked
 
 733
 * 733 is the only prime of the form p<sup>p!</sup> + q<sup>q!</sup>, where p and q are consecutive primes: 733 = 2<sup>2!</sup> + 3<sup>3!</sup>.; [Teofilatto] AI checked
-* 733 is the largest three-digit permutable prime; [Gallardo] checked
 * 733 = 7 + 3! + (3!)!, and it is the smallest multidigit number which can be represented this way; (checked) (mine with Alesha A124107: Numbers n such that n is the sum of the augmenting factorials of the digits of n, e.g. 733 = 7 + 3! + (3!)!.)
 * 733 is the smallest Beastly cousins prime number, that is it &plusmn; 666 are primes; A143726
 
@@ -2907,7 +2909,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 735
 * 735 is the smallest composite number that is the concatenation of its distinct prime factors; (confirmed by two different sequences A083359 and A096595) A324257
 * 735 is the smallest composite number whose digits are an anagram of the combined digits of its distinct prime factors: 3, 5, and 7; (A096595 Numbers n with the property that n is an anagram of the digits of the distinct prime factors of n) repeat of a previous property) AI checked
-* 735 is the smallest number which together with its successor has the same average of prime factors; A227755
+* 735 is the smallest number n such that n and n + 1 have the same average of their prime factors, counted with multiplicity: (3 + 5 + 7 + 7)/4 = (2 + 2 + 2 + 2 + 2 + 23)/6 = 11/2; AI checked A227755
 
 736
 * 736 is the smallest number n such that n and 2<sup>n</sup> end with the same three digits; (checked) (such that n and 2^n end with the same three digits.)
@@ -2978,7 +2980,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 773
 * 773 is the smallest prime p with property that appending or prepending any single decimal digit to p does not produce a prime; A240843
-* 773 is the smallest home prime that is home to five primes; A118756
+* 773 is the smallest home prime that is home to exactly five numbers; A118756
 * 773 is the smallest Henry VIII prime: it is left-truncatable, but can't be left-truncated from another prime; [Kahan and Weintraub] (A055521 Restricted left truncatable (Henry VIII) primes.) A060825
 * 773 is the smallest odd number n so that n+2<sup>k</sup> is composite for all k less than n; (A033919 Odd k for which k+2^m is composite for all m < k.)
 * 773 is the largest three-digit Unholey prime: such primes do not have holes in their digits; (checked) (p.c.)
@@ -2988,7 +2990,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 780
 781
-* The diagonals of a regular tridecagon divide it into 50 regions; A007678
+* The diagonals of a regular tridecagon divide it into 781 regions; A007678
 * 781 is the sum of the first five powers of 5: 781 = 1 + 5 + 25 + 125 + 625; (A038477 Sums of 5 distinct powers of 5.)
 * 781 is the smallest strong pseudoprime to base 5; A020231
 
@@ -2999,7 +3001,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 786 is the largest number n for which C(2n, n) is not divisible by the square of any odd prime; AI checked
 
 787
-787 is the smallest prime expressible in two different ways as the sum of a prime and its digit reversal: 787 = 443 + 344 = 641 + 146; [Gupta] AI checked
+* 787 is the smallest prime expressible in two different ways as the sum of a prime and its digit reversal: 787 = 443 + 344 = 641 + 146; [Gupta] AI checked
 * 787 is the smallest prime formed from the concatenation of n, n+1, and n; (A068660 Primes among the concatenation of n, (n+1) and n.)
 * 787 is the smallest prime p such that 2p + 1 is abundant; A267476
 
@@ -3007,7 +3009,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 788 is the smallest of 6 consecutive numbers divisible respectively by 6 consecutive primes; (virtue science) A072722 A072562 (A072722 Smallest of 6 consecutive integers divisible respectively by 6 consecutive primes.) (A072730 Smallest of 5 consecutive integers divisible respectively by 5 consecutive primes.)
 
 791
-791 is the smallest number D congruent to 7 modulo 8, with every prime factor congruent to 1 or 7 modulo 8, for which X<sup>2</sup> &minus; D Y<sup>2</sup> = 2 has no integer solutions; A263010 AI checked
+* 791 is the smallest number D congruent to 7 modulo 8, with every prime factor congruent to 1 or 7 modulo 8, for which X<sup>2</sup> &minus; D Y<sup>2</sup> = 2 has no integer solutions; A263010 AI checked
 
 793
 * 793 is the largest number not divisible by 4 that can be written as the sum of three positive squares in exactly one way, ignoring order: 793 = 6<sup>2</sup> + 9<sup>2</sup> + 26<sup>2</sup>; (A095812 Greatest number, not divisible by 4, having exactly n partitions into three positive squares.) AI checked
@@ -3031,7 +3033,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 809
 * 809 is the smallest prime whose fourth power is zeroless pandigital (i.e., containing all digits from 1 to 9); [Gupta] checked A345875
 * 809 is the only three-digit pime: pimes are primes whose digits contain circles, i.e., using only the digits 0, 6, 8, 9; (checked)
-* 809 is the smallest Cyclops prime with holy digits (0,8,8,9); A160561
+* 809 is the smallest Cyclops prime with holy digits (0,6,8,9); A160561
 
 810
 
@@ -3119,7 +3121,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 858 is the smallest palindrome with 4 different prime factors; (A046394 Palindromes with exactly 4 distinct prime factors.)
 
 859
-?? 859 is conjectured to be the largest prime that cannot be the center of a 3 &times; 3 magic square of nine distinct primes; [Rivera] AI checked
+* As of December 2026, 859 is conjectured to be the largest prime that cannot be the center of a 3 &times; 3 magic square of nine distinct primes; [Rivera] AI checked
 
 861
 * 861 is the smallest number n such that &sigma;(n)=8*reversal(n); (checked) (parameter 8) (A115749 Numbers n such that sigma(n)=8*reversal(n).)
@@ -3155,7 +3157,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 
 887
 * 887 is the smallest prime with the gap of at least 20 until the next prime; A031938
-* 887 is the earliest 3-digit prime to appear in the decimal expansion of the golden ratio; A031938
+* 887 is the earliest 3-digit prime to appear in the decimal expansion of the golden ratio;
 
 888
 * 888 is the only number whose cube (700227072) consists of 3 digits each occurring 3 times; (checked with Mathematica) (62^3 contains three digits each one twice)
@@ -3167,7 +3169,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 891 is the smallest number which is the reversal of the sum of its proper substrings: 8 + 9 + 1 + 89 + 91 = 198; (checked with Mathematica) (mine A125303: Each number in this sequence is the reversal of the sum of its proper substrings.)
 
 892
-* 892 is the smallest magic constant of any 5 by 5 magic square composed of triangular numbers; A031938
+* 892 is the smallest magic constant of any 5 by 5 magic square composed of triangular numbers; A272932
 
 893
 * 893 is the largest number such that its square is a concatenation of two 3-digit primes (its square is 797449); A153048
@@ -3213,7 +3215,7 @@ NS All integers ever tested in the Collatz problem eventually ends in the sequen
 * 919 is the smaller member of the only pair of distinct primes each equal to the sum of the cubes of the other's digits; its partner is 1459: 919 = 1<sup>3</sup> + 4<sup>3</sup> + 5<sup>3</sup> + 9<sup>3</sup>, and 1459 = 9<sup>3</sup> + 1<sup>3</sup> + 9<sup>3</sup>; [Hartley] A046156 AI checked
 * 919 is the smallest number which is not the difference between two positive palindromes; (confirmed by A084843 Numbers n such that no palindrome m exists with n + m also palindromic) A083142
 * 919 is the smallest palindromic prime whose digital root equals its middle digits; (A082518 Palindromic primes whose digital root equals their middle digits.)
-NS 919 is conjectured to be the largest palindromic prime such that the next prime is a palindrome; (A069803 Smaller of two consecutive palindromic primes.)
+* As of December 2026, 919 is the largest known palindromic prime whose next prime, 929, is also palindromic; AI checked (A069803 Smaller of two consecutive palindromic primes.)
 * 919 is the smallest prime p such that p-1 and p+1 are both divisible by non-trivial cubes (919 - 1 = 2*3<sup>3</sup>*17 and 919 + 1 = 2<sup>3</sup>*5*23); A162870
 
 924
@@ -3231,13 +3233,12 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 935 is the smallest product n of three distinct odd primes such that n + d + 1 is prime for every divisor d of n; (A120810 Integers of the form p*q*r in A120806: x+d+1 is prime for all divisors d of x, where p, q and r are distinct odd primes.) AI checked
 
 941
-* 941 is the smallest prime formed from reverse concatenation of three consecutive squares; [Gupta] (its the first three squares)
- A104302
+* 941 is the smallest prime formed from reverse concatenation of three consecutive squares; [Gupta] (its the first three squares)A104302
 * 941 is the smallest of the 363 distinct primes obtainable as (A + B)<sup>C</sup> + (D + E)<sup>F</sup> + (G + H)<sup>I</sup>, using the digits 1–9 exactly once. Its unique representation, apart from reordering terms and swapping addends within parentheses, is 941 = (4 + 5)<sup>3</sup> + (6 + 8)<sup>2</sup> + (7 + 9)<sup>1</sup>; [De Geest] AI checked
 * 941 is the smallest prime whose proper substrings sum to its digit reversal: 9 + 4 + 1 + 94 + 41 = 149; AI checked
-942
 
-942 is the smallest abundant number that differs from the next abundant number by 3; A228382
+942
+* 942 is the smallest abundant number that differs from the next abundant number by 3; A228382
 943
 
 944
@@ -3256,6 +3257,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 952
 * The diagonals of a regular tetradecagon divide it into 952 regions; A007678
+
 954
 * 954 is the smallest number n such that if you subtract its reverse from it you would get a natural number with the same digits as n: 954 - 459 = 495; (checked with Mathematica) (mine A121969: Numbers n such that if you subtract n-reversed from n you get a natural number with the same digits as n.)
 * 954 is the smallest number n such that &sigma;(n) = &sigma;(n+1)+&sigma;(n-1); (checked with Mathematica) (A073500 - Numbers n such that sigma(n)=sigma(n+1)+sigma(n-1).)
@@ -3273,7 +3275,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 960
 * 960 is the number of different starting positions in the Fischer random chess game; A157851
 * 960 is the smallest number n such that there are exactly 10 solutions to the equation x<sup>2</sup> - y<sup>2</sup> = n with non-negative x and y; A257417
-* 960 is the smallest area of a cyclic quadrilateral with sides equal to the first four primes; A330496
+* 960 is the smallest squared area of a cyclic quadrilateral with sides equal to the first four odd primes; A330496
 * 960 is the second-largest number equal to the sum of its digits and their cubes: 960 = 9 + 6 + 0 + 9<sup>3</sup> + 6<sup>3</sup> + 0<sup>3</sup>; (A065138 Numbers which are equal to the sum of their digits plus the sum of cubes of their digits.) AI checked
 
 961
@@ -3341,7 +3343,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1000 is the smallest cube formed by concatenating other cubes; A019548
 * A millennium has 1000 years;
 * 1000 = 10<sup>3</sup>, as such it is the smallest product of three 2-digit numbers; A033830
-* 1000 is the smallest number containing letter A when written out in American English; (??not true, sometimes the rule is to pronounce 101 as one hundred and one) A029722
+* 1000 is the smallest number containing letter A when written out in American English; A029722
 * 1000 is the smallest number whose scientific notation (1E3) is shorter than its decimal representation; A168650
 * 1000 is the smallest cube of a non-palindromic number; A319441
 
@@ -3349,14 +3351,14 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1001 is the smallest palindrome consisting only of 0s and 1s that represents a composite number in every base; AI checked
 * 1001 is the smallest palindromic product of 3 consecutive primes; checked
 * 1001 is the smallest number containing 2 pairs of identical digits; A291269
-* 1001 is the smallest number whose seventh power contains the same set of digits as another seventh power. Surprisingly, it is also the smallest number whose eighth power contains the same set of digits as another eighth power; 133208
+* 1001 is the smallest number whose seventh power contains the same set of digits as another seventh power. Surprisingly, it is also the smallest number whose eighth power contains the same set of digits as another eighth power; A133208
 
 1002
 * 1002 is the smallest number, not counting 1 such that its base 2 representation ends with its base 3 representation; A169828 checked
 1003
 
 1005
-* 1005 is the smallest number whose English name contains all five vowels at least once when &ldquo;and&rdquo; is omitted: &ldquo;one thousand five; (A058180 Numbers whose English names include all five vowels exactly once.)
+* 1005 is the smallest number whose English name contains all five vowels at least once when &ldquo;and&rdquo; is omitted: &ldquo;one thousand five&rdquo;; (A058180 Numbers whose English names include all five vowels exactly once.)
 
 1006
 * 1006 is the smallest four-digit number that becomes larger when turned upside down;
@@ -3364,7 +3366,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 1008
 * 1008 is the smallest number equal to six times the number of primes below it: 1008 = 6 &times; 168; AI checked
-* 1008 is the smallest integer n for which the number of primes less than or equal to n equals n/6; checked
+
 
 1009
 * 1009 is the smallest prime containing a prime number of zeroes; [Gallardo] (checked, trivial)
@@ -3372,7 +3374,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1009 is the smallest four-digit prime; (checked)
 * 1009 is the smallest number expressible as the sum of three distinct positive cubes in more than one way: 1009 = 1<sup>3</sup> + 2<sup>3</sup> + 10<sup>3</sup> = 4<sup>3</sup> + 6<sup>3</sup> + 9<sup>3</sup>; (A024974 Numbers that are the sum of 3 distinct positive cubes in 2 or more ways.) AI checked
 * 1009 is the smallest prime made up of a nonprime number of only nonprime digits; A153640 
-* 1009 is the lexicographically earliest prime among primes less than 1000; A210759
+* 1009 is the lexicographically earliest prime among primes less than 10000; A210759
 
 1010
 * 1010 is the smallest generalized Smarandache palindrome which is not a palindrome: it can be represented as a non-trivial palindrome AA, where A = 10; (A082461 Generalized Smarandache palindromes which are not palindromes: a generalized Smarandache palindrome (GSP) is a number of the form a1a2...anan...a2a1 or a1a2...an-1anan-1...a2a1, where all a1, a2, ..., an are positive integers of various number of digits) checked
@@ -3458,8 +3460,8 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 1045
 * 1045 is the smallest octagonal number that is the sum of ten consecutive octagonal numbers; A258130
-1
-049
+
+1049
 * 1049 is the smallest prime containing all square digits exactly once; [Gupta] A331346
 * 1049 is the smallest prime p such that digits of p<sup>2</sup> appear in p (1049<sup>2</sup> = 1100401); (checked) (A030083 Primes such that digits of p^2 appear in p.)
 
@@ -3543,8 +3545,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 1105
 * 1105 is the smallest Carmichael number whose reversal is prime; (checked)
 * 1105 = 5 x 13 x 17 is the product of the three smallest primes of the form 4n + 1; [Capelle] (checked)
-* 1105 is the smallest pseudoprime to both base 2 and base 3. BTW, it is also a pseudoprime to base 7; (A052155 Pseudoprimes to both base 2 and base 3, i.e. intersection of A001567 and A005935.) A083738
-* 1105 is the largest 4-digit pseudoprime to base 2; A001567 
+* 1105 is the smallest pseudoprime to both base 2 and base 3. It is also a pseudoprime to base 7; (A052155 Pseudoprimes to both base 2 and base 3, i.e. intersection of A001567 and A005935.) A083738
 * 1105 is the smallest hypotenuse of exactly 13 distinct Pythagorean triangles; A097102
 * 1105 is the smallest number such that n, n+1 and their sum have at least 3 distinct prime factors; A168629
 * 1105 is the smallest hypotenuse of a right triangle which is the product of three distinct odd primes; A264498
@@ -3582,7 +3583,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 1122
 
 1123
-* The 23rd of November is the only date which can be read as a prime in both formats: 'month-day' and 'day-month'; [Kik] (17 and 71?or 101, 107 and 701, 311 and 1103, 709 and 907, 911 and 1109 and it is not a date)
+* November 23 is the only calendar date whose month and day are both two-digit numbers and whose concatenations in both orders are prime: 1123 and 2311; AI checked [Kik]
 * 1123 is a prime formed by concatenating the first four Fibonacci numbers; [Gupta] (A104285 Primes which are the concatenation of four consecutive fibonacci numbers.) A104285
 
 1124
@@ -3621,7 +3622,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1152 is the number of SOLSSOMs of order 4: labeled pairs consisting of a self-orthogonal Latin square and a symmetric orthogonal mate; A166490 AI checked
 
 1153
-* 11:53 PM is the last time before midnight on a 12-hour clock whose digits, with the colon removed, form a prime number: 1153s; [Hageman] (checked)
+* 11:53 PM is the last time before midnight on a 12-hour clock whose digits, with the colon removed, form a prime number: 1153; [Hageman] (checked)
 * 1153 is the smallest four-digit prime whose digit sum equals the gap to the next prime: 1163 &minus; 1153 = 1 + 1 + 5 + 3 = 10; AI checked
 
 1155
@@ -3666,7 +3667,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 1197
 * 1197 is the one thousandth composite number; (checked with Mathematica)
-* 1197 is the smallest number that that is not a prime power and contains as substrings the maximal prime powers that divide it; (1197 = 7 * 8 * 19) (A059401 Numbers that contains as substrings every maximal prime power dividing them.)
+* 1197 is the smallest number that is not a prime power and contains as substrings the maximal prime powers that divide it; (1197 = 7 * 9 * 19) (A059401 Numbers that contains as substrings every maximal prime power dividing them.)
 
 1200
 * 1200 is the number of 3 cycles on the graph of the regular 600-cell; A167985
@@ -3687,6 +3688,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 1215
 * 1215 is the smallest number n where n and n+1 are both products of 6 or more primes; A346207
 * 1215 is the lesser of two consecutive numbers each divisible by a fifth power; (A068783 Lesser of two consecutive numbers each divisible by a fifth power.)
+
 1217
 * 1217 is the smallest prime p such that x<sup>16</sup> = 2 has no solution mod p, but x<sup>8</sup> = 2 has a solution mod p; 
 
@@ -3703,7 +3705,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 1231
 * 1231 is bar coding for 5 in Universal Product Code (barcode); (checked) (A091329 Bar coding for digits 0 through 9 in Universal Product Code (or UPC).)
 * 1231 is the last date of a year in the month/day format. Coincidentally it is prime; checked
-* 1231 is the smallest mountain emirp. Also, it is the smallest four-digit mountain prime; A182721 * 191 is the largest three-digit mountain prime; A134951
+* 1231 is the smallest mountain emirp and the smallest four-digit mountain prime; A182721, A134951
 
 1233
 * 1233 = 12<sup>2</sup> + 33<sup>2</sup> is the smallest 2n-digit number that is the sum of the squares of its n-digit halves; (There are only 2 4-digit numbers like this - the other one is 8833) (checked with Mathematica) (A055616 Numbers with 2*n digits which are the sum of the squares of their n-digit halves (leading zeros allowed only for the second half).)
@@ -3757,7 +3759,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1296 is the total number of rectangles one may draw on a standard chessboard; [Patterson] (2C9 squared)
 * 1296 is the smallest number with 25 divisors; A137488
 * 1296 is the smallest square which when subtracted from its reverse forms a positive square; A152071
-* 1296 is the smallest semiprime to the power of another semiprime (1296 = 9<sup>4</sup>); A217908
+* 1296 is the smallest number of the form a<sup>b</sup> with distinct semiprimes a and b: 1296 = 6<sup>4</sup>; AI checked A217908
 
 1297
 * 1297 is the smallest prime whose reverse is the square of a Fibonacci number (7921 = 89<sup>2</sup>); [Gupta] checked
@@ -3775,7 +3777,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1307 is the largest prime of the set of five consecutive primes whose sums of digits are a set of five distinct primes (Five consecutive primes are 1291, 1297, 1301, 1303, and 1307 with sums of digits 13, 19, 5, 7, and 11); (A106816 Smallest prime of the set of five consecutive primes whose sum of digits is a set of five distinct primes.)
 
 1309
-* 1309 is the smallest prime which is the first of a triple of consecutive sphenic (products of 3 distinct primes) numbers; (A066509 a(n) is the first of a triple of consecutive integers, each the product of three distinct primes.)
+* 1309 is the smallest number which is the first of a triple of consecutive sphenic numbers; (A066509 a(n) is the first of a triple of consecutive integers, each the product of three distinct primes.)
 
 1310
 * 1310 is the smallest sphenic number whose neighbors are sphenic (products of 3 distinct primes); A248202
@@ -3799,7 +3801,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 1331
 * 1331 is the smallest non-trivial cube containing only odd digits; (checked) (A030100 Cubes whose digits are all odd.)
-?? 1331 is the largest known cube whose decimal representation uses exactly two distinct digits, neither of them zero; AI checked (checked with Mathematica up to 10,000,000^3)
+* As of December 2026, 1331 is the largest known cube whose decimal representation uses exactly two distinct digits, neither of them zero; AI checked (checked with Mathematica up to 10,000,000^3)
 * 1331 is the smallest cube containing every digit it contains exactly twice; (checked) (A052052 Cubes whose digits occur with an equal minimal frequency of 2.) (mine A122659: Cubes whose digits occur exactly twice.)
 * 1331 is the smallest even-digit palindromic perfect power; (checked) (A076443 Even-digit palindromic perfect powers.)
 * 1331 is the smallest cube ending in a different positive cube; (checked) (A038677 Cubes ending in a (different) cube.)
@@ -3926,7 +3928,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1459 is the larger member of the only pair of distinct primes each equal to the sum of the cubes of the other's digits; its partner is 919: 919 = 1<sup>3</sup> + 4<sup>3</sup> + 5<sup>3</sup> + 9<sup>3</sup>, and 1459 = 9<sup>3</sup> + 1<sup>3</sup> + 9<sup>3</sup>; AI checked
 
 1466
-* 1466 is the smallest number that is next to the sum of the factorials of its digits (1!+4!+6!+6! = 1445); A215849
+* 1466 is the smallest number that is next to the sum of the factorials of its digits (1!+4!+6!+6! = 1465); A215849
 
 1469
 * 1469 is the smallest number n such that both n and its reversal are squarefree, none of the prime factors of n are palindromes, and the prime factors of the reversal of n are the reversals of those of n: 1469 = 13*113 and 9641 = 31*311; (A083526 Composite n such that both n and its reversal in base 10 are squarefree, none of the prime factors of n are palindromes, and the prime factors of the reversal of n are the reversals of those of n.)
@@ -3945,7 +3947,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1491 is the smallest number such that n and prime(n) end with the same three digits; (checked with Mathematica) (A067841 Numbers n such that n and prime(n) end with the same three digits.)
 
 1493
-?? 1493 is the largest known Stern prime: it cannot be expressed as the sum of a smaller prime and twice a nonzero square; AI checked (planetMath.org)
+* As of December 2026, 1493 is the largest known Stern prime: it cannot be expressed as the sum of a smaller prime and twice a nonzero square; AI checked (planetMath.org)
 
 1500
 1511
@@ -3967,8 +3969,8 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 1531
 * 1531 is the smallest first member of a prime quintuplet in a 2p-1 progression: numbers n such that n remains prime through 4 iterations of function f(x) = 2x - 1; (A057328 First member of a prime quintuplet in a 2p-1 progression.)
-1531
 * 1531 is the smallest four-digit prime that appears in its own fourth power: 1531<sup>4</sup> = 5494<strong>1531</strong>69521; AI checked (virtue science) (very many numbers - 5, 363, ...) (A075904 Numbers n such that n^4 has n as a substring of its decimal expansion.)
+
 1537
 
 1540
@@ -3994,7 +3996,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 
 1555
 * 1555 is the sum of the first five powers of 6: 1555 = 1 + 6 + 36 + 216 + 1296; checked
-* 1555 is the largest n so that the quadratic field Q(&radic;&minus;n) has class number 4; (virtue science) A013658, A038552, A046085
+* 1555 is the largest squarefree number n such that the quadratic field Q(&radic;&minus;n) has class number 4; (virtue science) A013658, A038552, A046085
 
 1557
 * 1557 is the smallest number that has a square where the first 6 digits alternate: 1557<sup>2</sup> = 2424249; (checked with Mathematica, the others are: 6742^2 = 45454564 and 9101^2 = 82828201)
@@ -4020,7 +4022,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1575 is the smallest odd number n such that n! divided by the product of the factorials of all the proper divisors of n is not an integer; (checked the coding in A075460) (A075460 Odd primitive numbers such that n! divided by product of factorials of all proper divisors of n is not an integer.)
 
 1583
-?? 1583 is conjectured to be the largest exponent n such that 2<sup>n</sup> contains no three consecutive identical decimal digits; AI checked A216064
+* As of December 2026, 1583 is conjectured to be the largest exponent n such that 2<sup>n</sup> contains no three consecutive identical decimal digits; AI checked A216064
 
 1584
 * 1584 is the smallest number whose product of digits equals 10 times the sum of its prime factors, without multiplicity (1584 = 2<sup>4</sup>*3<sup>2</sup>*11 and 1*5*8*4 = 160 = 10(2+3+11)); A306313
@@ -4035,10 +4037,10 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1600 is the smallest number n such that the largest prime factor of n<sup>4</sup>+1 is less than n; A309562
 
 1601
-* 1601 is the largest of 40 consecutive primes represented by the famous quadratic formula n<sup>2</sup> + n + 41, which is prime for 0 &leq; n &leq; 39; (checked) [Terr] 
+* 1601 is the largest of the 40 primes produced by Euler's polynomial n<sup>2</sup> + n + 41 at the consecutive integer inputs 0 &leq; n &leq; 39; AI checked [Terr]
 
 1609
-* 1609 is the number of meters in a mile; [Wu] (checked) (it is approximate)
+* 1609 is approximately the number of meters in a mile; [Wu] (checked) (it is approximate)
 
 1618
 * 1618 is the first four digits in the decimal expansion of the golden ratio, and it is a Mersenne prime when turned upside down; [Wu] checked
@@ -4086,7 +4088,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1680 is the smallest number with 40 divisors; (checked with Mathematica) A175749
 * 1680 is the smallest area of a triangle with sides, area, and two medians being integers; A181928
 * 1680 is the smallest number n such that 2n &minus; 1 is less than &sigma;(n) &minus; &sigma;(n-2). Equivalently, 1680 is the smallest n such that the sum of non-divisors of n is less than the sum of non-divisors of n-2; A231548 checked
-* 1680 is the smallest number n such that 2n - &phi;(x) = &sigma;(x)/2; A290704
+* 1680 is the smallest number n such that 2n - &phi;(n) = &sigma;(n)/2; A290704
 
 1681
 * 1681 (= 41<sup>2</sup>), is smallest composite number generated by the Euler polynomial n<sup>2</sup> + n + 41; A145292
@@ -4094,10 +4096,9 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1681 is the smallest number n such that n*prime(n)+(n+1)*prime(n+1) is a perfect square; A175897
 
 1682
-* 1682 is the smallest number n such that n together with its double and triple contain every digit; A120564
 
 1683
-?? 1683 is the only known number n with exactly n representations as a sum of three distinct primes, ignoring order; AI checked [Rivera] 
+* As of December 2026, 1683 is the only known number n with exactly n representations as a sum of three distinct primes, ignoring order; AI checked [Rivera] 
 
 1691
 * 1691 is the smallest invertible (same upside-down) Tnaillirb: a brilliant number whose reversal is a different brilliant number; [Post] (checked through A097435 Numbers n such that n and its reversal are distinct brilliant numbers)
@@ -4108,10 +4109,10 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1692 is the smallest even number whose square begins with two identical three-digit blocks: 1692<sup>2</sup> = 2862864; AI checked (1429 is the smallest one)
 
 1696
-* The diagonals of a regular hexadecagon divide it into 50 regions; A007678
-?? 1699 is the largest known prime that cannot be expressed as the sum of the squares of at most five distinct composite numbers; AI checked (virtue science)
+* The diagonals of a regular hexadecagon divide it into 1696 regions; A007678
 
 1699
+* As of December 2026, 1699 is the largest known prime that cannot be expressed as the sum of the squares of at most five distinct composite numbers; AI checked (virtue science)
 * 1699 is the smallest prime p such that the sum of the digits of p is not prime, but the sum of each digit raised to the 4th power is prime; (A091368 Primes p such that the sum of the digits of p is not prime, but the sum of each digit raised to the 4th power is prime.)
 
 1705
@@ -4176,7 +4177,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1782 is the smallest number n such that n and 4n are anagrams; (checked with Mathematica) (A023088 k and 4k are anagrams.) (mine A133220 a(n) is the smallest number k such that k and n*k are anagrams.)
 
 1783
-?? 1783 is the largest prime factor occurring in the sociable cycle with the smallest known member: 12496, 14288, 15472, 14536, and 14264; AI checked (checked with Mathematica)
+* As of December 2026, 1783 is the largest prime factor occurring in the sociable cycle with the smallest known member: 12496, 14288, 15472, 14536, and 14264; AI checked (checked with Mathematica)
 
 1791
 
@@ -4207,7 +4208,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 1840 is the number of position in chess where white moves and checkmates in one move, while white has a king, knight, and a bishop, while black has a king; A274683
 
 1843
-* 1843 is the smallest complex number that divides a Euclid number (primorial plus 1); A297894
+* 1843 is the smallest composite number that divides a Euclid number (primorial plus 1); A297894
 
 1844
 * 1844 is the smallest numbers that is not a difference of two numbers that are palindromes in binary; A290393
@@ -4373,7 +4374,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2074 is the smallest starting number that never reaches zero when repeatedly replaced by the absolute difference between the decimal reversals of its largest proper divisor and largest prime factor, with 1 mapped to 0; AI checked(A076425 Numbers n such that zero is never reached by iterating the mapping k -> abs(reverse(lpd(k))-reverse(Lpf(k))). lpd(k) is the largest proper divisor and Lpf(k) is the largest prime factor of k.)
 
 2084
-* 2064 is the cell number where a knight is trapped when moving on a spirally numbered chessboard to the lowest available unvisited cell and starting at cell 1; A333684
+* 2084 is the cell number where a knight is trapped when moving on a spirally numbered chessboard to the lowest available unvisited cell and starting at cell 1; A316667
 
 2089
 * 2089 is the largest of six consecutive primes whose sum of digits is prime (if we consider fewer than 6 consecutive primes the smallest will be 2); (A106719 Smallest of six consecutive primes whose sum of digits is prime.) A106720
@@ -4414,7 +4415,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2175 is the least positive integer requiring the maximum number of terms, namely 143, when expressed as a sum of positive seventh powers; A018886, A002804 
 
 2178
-* 2178 is the smallest non-palindromic number which when multiplied by its reverse yields a fourth power: 2718 * 8712 = 66<sup>4</sup>; checked (2178 = 2*9*121 and 8712 = 8*9*121) (not true - also palindromic squares, and 10000, besides the reverse also works. It is possible that this is the only non-palindrome pair without not ending in 0) (mine A131760 Numbers n such that n multiplied by its reverse yields a fourth power.)
+* 2178 is the smallest non-palindromic number which when multiplied by its reverse yields a fourth power: 2178 &times; 8712 = 66<sup>4</sup>; checked (2178 = 2*9*121 and 8712 = 8*9*121) (not true - also palindromic squares, and 10000, besides the reverse also works. It is possible that this is the only non-palindrome pair without not ending in 0) (mine A131760 Numbers n such that n multiplied by its reverse yields a fourth power.)
 * 2178 is the smallest number that is one fourth of its reverse; (checked) (A008918 4*n = (n written backwards).)
 * 2178 is the smallest number n such that two applications of 'Reverse and Subtract' lead to n (note that one application never leads to n); (A072141 Numbers n such that two applications of 'Reverse and Subtract' lead to n, whereas one application does not lead to n.)
 
@@ -4437,7 +4438,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2203 is the smallest prime average of two successive perfect powers; (checked with Mathematica) (A075455 Prime averages of two successive perfect powers (pp(n) + pp(n+1))/2.)
 
 2207
-?? 2207 is the 16th Lucas number and the largest known Lucas prime with a composite index; AI checked [Dobb] (conjecture)
+* As of December 2026, 2207 is the 16th Lucas number and the largest known Lucas prime with a composite index; AI checked [Dobb] (conjecture)
 
 2210
 * 2210 is the smallest abundant number that is one greater than a square; A178458
@@ -4517,10 +4518,10 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2357 is the smallest four-digit number whose digits are distinct primes. It is also prime itself; (checked) (A108419 Primes with at least one of each prime digit.)
 
 2364
-* 2364 is the smallest 4-digit number with digits greater than 1 that is divisible by all four of its digits; A187238
+* 2364 is the smallest 4-digit number with four distinct digits greater than 1 that is divisible by all four of its digits; A187238
 
 2375
-* 2375 is the smallest composite number containing all single digit primes as its digits; 
+* 2375 is the smallest composite number containing all four distinct single-digit primes as its digits; 
 
 2380
 * 2380 is the number of intersections of diagonals inside a regular heptadecagon; A006561
@@ -4608,7 +4609,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2520 is the smallest number divisible by 1 through 10;
 * 2520 is the smallest number n such that n&tau;(n) &gt; prime(4n); (A068352 Numbers n such that n*tau(n)>prime(4*n) where tau(n)=A000005(n).)
 * 2520 is the smallest number n such that n&tau;(n) &gt; 5prime(n); (A068547 Numbers n such that n*tau(n)>5*prime(n).) checked Here tau is the number of divisors.
-* 2520 is the largest highly composite number, which are the numbers with more divisors than any number less than double itself; A072938 
+* 2520 is the largest highly composite number, whose next highly composite number is twice as large; A072938 
 
 2521
 
@@ -4616,7 +4617,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2522 is the smallest number n such that the factorizations of n through n+5 have same number of primes (including multiplicities); (A045942 Numbers n such that factorizations of n through n+5 have same number of primes (including multiplicities).)
 
 2523
-* 2523 is the smallest number n such that n, n+2, n+4 are of the form p^2*q where p and q are distinct primes. In addition n_6 is also of the same form; A308735 
+* 2523 is the smallest number n such that n, n+2, n+4 are of the form p<sup>2</sup> &times; q where p and q are distinct primes. In addition n+6 is also of the same form; A308735 
 
 2526
 * 2526 is the smallest squarefree number differing by more than 3 from any other squarefree number; A268332 
@@ -4634,7 +4635,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2551 is the smallest prime such that n^2 + n + 4 is a palindrome; [Russo] A027716
 
 2556
-* 2556 is the smallest member of an amicable triple: three numbers such that the number of proper divisor of each equals the same number which is the sum of all the numbers in a triple; A125492
+* 2556 is the largest member of the amicable triple with the smallest common divisor sum: 1980, 2016, and 2556. The sum of all divisors of each member is 6552, which is also the sum of the three members; AI checked A125492
 
 2568
 * 2568 is the number of digits in 1000!; checked
@@ -4701,10 +4702,7 @@ NS 919 is conjectured to be the largest palindromic prime such that the next pri
 * 2777 = 12 + 23 + 35 + 47 + 511 + 613 + 717 + 819 is the smallest prime of this form, where each term is the concatenation of n and n-th prime; [Poo Sung] (checked with Mathematica)
 
 2801
-NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequence depending on a parameter 7 - not very interesting) (checked) (A102170 Primes of the form Sum[7^i,{i,1,n}].)
-
-2801
-* 2801 is the sum of the first five powers of 7: 2801 = 1 + 7 + 49 + 343 + 2401; checked
+* 2801 is the smallest prime expressible as a sum of consecutive powers of 7 starting with 1: 2801 = 1 + 7 + 7<sup>2</sup> + 7<sup>3</sup> + 7<sup>4</sup>; AI checked (checked) A102170
 
 2823
 * 2823 is the smallest magic constant of a 4 by 4 magic square composed of tetrahedral numbers; A271579
@@ -4728,7 +4726,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 2946 is the smallest number n such that in the list of the first n primes there are more primes with the remainder 1 mod 4 than with the remainder 3 mod 4; (Chebyshev bias - http://mathworld.wolfram.com/ChebyshevBias.html) A096628
 
 2955
-* 2955 is the only number whose 5<sup>th</sup> power has digits that all occur twice: 2955<sup>5</sup> = 22531610074846875; (checked with Mathematica)
+* 2955 is the only number whose 5<sup>th</sup> power has digits that all occur twice: 2955<sup>5</sup> = 225313610074846875; (checked with Mathematica)
 
 2987
 * 2987 is the start of the smallest set of 6 consecutive deficient numbers in arithmetic progression (by the way, the set of 5 such numbers starts at 1); A231628
@@ -4795,16 +4793,18 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 3117
 * 3117 is the smallest magic sum of a 3 &times; 3 magic square formed from nine distinct primes in arithmetic progression; AI checked A269324
 
+3121
+* 3121 is the largest minimal prime in base 5; wiki
+
 3123
 * 3123 is the sum of the fourth powers of the first four prime numbers; (checked) A133526
 
 3125
 * 3125 is the smallest hypotenuses for which there exist exactly 5 distinct Pythagorean triangles; A084649
 * 3125 is the smallest number of the form p<sup>p</sup> that contains p as a substring; A169753
-* 3125 is the largest minimal prime in base 5; wiki
 
 3136
-* the second smallest square (after 36) that remains square if all its digits are decremented by 1; checked
+* 3136 is the second smallest square (after 36) that remains square if all its digits are decremented by 1; checked
 
 3137
 * 3137 is the smallest four-digit prime that is comprised of two consecutive primes concatenated; [Patterson] (checked with Mathematica) A086103
@@ -4852,7 +4852,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 
 3319
 * 2<sup>3319</sup> is the smallest 1000-digit power of 2; [Gupta] (checked with Mathematica)
-* 319 is the smallest prime which is pandigital in base 5; A175277
+* 3319 is the smallest prime which is pandigital in base 5; A175277
 
 3334
 * 3334 is the number of triangular polyominoes with 12 cells; A000577
@@ -4875,14 +4875,15 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3371 is the lesser of the smallest near-cube twin prime pair, that is a twin pair of the form k<sup>3</sup>-4 and k<sup>3</sup>-2; A178506
 
 3373
-* 3371 is the greater of the smallest near-cube twin prime pair, that is a twin pair of the form k<sup>3</sup>-4 and k<sup>3</sup>-2; A178506
+* 3373 is the greater of the smallest near-cube twin prime pair, that is a twin pair of the form k<sup>3</sup>-4 and k<sup>3</sup>-2; A178506
+
 3375
 * 3375 is the smallest cube that starts with 2 identical digits; (checked with Mathematica)
-* 3375 is the largest known cube which contains all prime digits; (the other one is 27) (checked with Mathematica upto 1,000,000)
+* 3375 is the second-smallest cube whose digits are all prime numbers; AI checked A195374
 * 3375 is the smallest deficient cube that is not a prime power (except 1); (checked with Number Gossip)
 
 3389
-* 3389 is the smallest home prime that is home to six primes; A118756
+* 3389 is the smallest home prime that is home to exactly six numbers; A118756
 
 3400
 * 3400 is the sum of fifth powers of the first three primes; A133532
@@ -4894,7 +4895,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3435 = 3<sup>3</sup> + 4<sup>4</sup> + 3<sup>3</sup> + 5<sup>5</sup>, it is the only non-trivial number that is equal to the sum of its digits raised to themselves (submitted by Dan MacKinnon); (http://arxiv.org/abs/0911.3038)
 
 3456
-* is the smallest multiple of 4 that is the concatenation of 4 consecutive natural numbers; (checked) (A082242 Multiples of 4 that are the concatenation of 4 consecutive natural numbers.)
+* 3456 is the smallest multiple of 4 that is the concatenation of 4 consecutive natural numbers; (checked) (A082242 Multiples of 4 that are the concatenation of 4 consecutive natural numbers.)
 
 3457
 * 3457 I sthe smallest index of a tetrahedral number that is Fermat pseudoprimes to base 2; A321866
@@ -4913,7 +4914,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3483 is the numerical equivalent of the word FIVE on a touch-tone telephone; (checked) (A079048 Numerical equivalents of words zero, one, two, three, ... on touch-tone telephone.)
 
 3511
-?? 3511 is the largest known Wieferich prime; AI checked (confirmed by wiki and Mathworld, but might not hold for too long) (A001220 Wieferich primes p: p^2 divides 2^(p-1) - 1.)
+* As of December 2026, 3511 is the largest known Wieferich prime; AI checked (confirmed by wiki and Mathworld, but might not hold for too long) (A001220 Wieferich primes p: p^2 divides 2^(p-1) - 1.)
 
 3527
 * The number of avoirdupois ounces in a gram and the width in centimeters of a pixel at 72 pixels per inch both begin 0.03527 in decimal; AI checked [Wu] (pixels to cms are relative, depending on the resolution, this is also not interesting) 
@@ -4950,7 +4951,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3618 is the smallest number n, such that the sum of the first n primes, prime squares, and prime cubes are all prime. As a bonus the sum of the first 3618 fourth powers of primes is also prime; (checked with Mathematica) A329539
 
 3624
-* 3624 is the smallest number that starts a sequence of four consecutive numbers with at least 4 prime divisors each; (checked) A119654
+* 3624 is the smallest number that starts a sequence of four consecutive numbers each having at least four prime factors, counted with multiplicity; AI checked A119654
 
 3628
 * 3628 is the smallest number n such that the internal digits of the square of n include the digits of n as subsequence, and n does not end in 0 (3628<sup>2</sup> = 13162384); ( Internal digits of n^2 include digits of n as subsequence, n does not end in 0.)
@@ -4983,10 +4984,10 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3744 is the number of ways to get full house in poker; checked
 
 3747
-* 3747 is the smallest number whose ninth power contains the same set of digits as another ninth power; 133208
+* 3747 is the smallest number whose ninth power is an anagram of a different ninth power: those of 3747 and 3756; AI checked A133208
 
 3761
-* 3761 is the smallest home prime that is home to eight primes; A118756
+* 3761 is the smallest home prime that is home to exactly eight numbers; A118756
 
 3762
 * 3762 is the smallest number n whose 10's complements have the same sum of divisors as n (&sigma;(3762) = &sigma;(6238) = 9360); A300796
@@ -5011,7 +5012,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3803 is the largest prime factor of 123456789; [Bottomley] (checked with Mathematica)
 
 3840
-* The product of five distinct even numbers which differ only in their last digits always ends in 3840;
+* The product of five distinct even numbers which differ only in their last digits is always divisible by 3840;
 * 3840 = 10!!; 
 
 3841
@@ -5050,7 +5051,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 3980 is the smallest multiple of 20 such that its digit sum to 20; A002998
 
 3989
-* 3989 is the largest number with four X's in its Roman numerals notation MMMCMLXXIX; note that five X's are impossible;
+* 3989 is the largest number with four X's in its Roman numerals notation MMMCMLXXXIX; note that five X's are impossible;
 
 3999
 * 3999 is the largest number properly expressible using Roman numerals I, V, X, L, C, D, and M (MMMCMXCIX); 
@@ -5105,7 +5106,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 4133
 * 4133 is the smallest prime of the form 1+(n+2)<sup>2</sup>+(n+4)<sup>4</sup>, for non-negative n; A162003 
 
-4149
+4140
 * 4140 is the number of partitions of 9 labeled elements; A000110
 
 4147
@@ -5119,10 +5120,10 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 4159 is the earliest 4-digit prime to appear in the decimal expansion of Pi; (A104824 Primes from merging of 4 successive digits in decimal expansion of Pi.)
 
 4160
-* 4160 is the only odd four-digit number equal to the sum of the cubes of their first digit, the number formed by their middle two digits, and their last digit: 4160 = 4<sup>3</sup> + 16<sup>3</sup> + 0<sup>3</sup> (the other is 4161); AI checked (checked with Mathematica)
+* 4160 is the only even four-digit number equal to the sum of the cubes of its first digit, the number formed by its middle two digits, and its last digit: 4160 = 4<sup>3</sup> + 16<sup>3</sup> + 0<sup>3</sup> (the other is 4161); AI checked (checked with Mathematica)
 
 4161
-* 4160 is the only even four-digit number equal to the sum of the cubes of its first digit, the number formed by its middle two digits, and its last digit: 4160 = 4<sup>3</sup> + 16<sup>3</sup> + 0<sup>3</sup>; AI checked(cube of first last and two middle digits) - see the previous one
+* 4161 is the only odd four-digit number equal to the sum of the cubes of its first digit, the number formed by its middle two digits, and its last digit: 4161 = 4<sup>3</sup> + 16<sup>3</sup> + 1<sup>3</sup>; AI checked(cube of first last and two middle digits) - see the previous one
 
 4167
 * 4167 can be expressed as 7! - 6! - 5! - 4! - 3! - 2! - 1!; checked
@@ -5160,7 +5161,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 4321 is the first four digits in decreasing order;
 
 4340
-* 4340 is the smallest number n such that the (n-1)-st deficient number is 3 plus n-th deficient number; A317046
+* 4340 is the smallest number n such that the (n+1)-st deficient number is 3 greater than the n-th deficient number: the 4340th and 4341st deficient numbers are 5774 and 5777; AI checked A317046
 
 4356
 * 4356 is the smallest number n such that three-halves of n equals the reverse of n; A285040
@@ -5192,10 +5193,10 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * The diagonals of a regular icosagon divide it into 4500 regions; A007678
 
 4503
-?? 4503 is the largest known number that cannot be expressed as a sum of four or fewer squares of composite numbers, with repetitions allowed; AI checked wiki
+* As of December 2026, 4503 is the largest known number that cannot be expressed as a sum of four or fewer squares of composite numbers, with repetitions allowed; AI checked wiki
 
 4513
-* 4513 is the only 4-digit number such that its square and its successor's square have the same set of digits; A072841
+* 4513 is the only four-digit number n such that n<sup>2</sup> and (n+1)<sup>2</sup> are anagrams of each other; AI checked A072841
 
 4523
 * 4523 is the earliest 4-digit prime to appear in the decimal expansion of e; (A104845 Primes from merging of 4 successive digits in decimal expansion of e.)
@@ -5204,7 +5205,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 4554 is the smallest palindromic super-3 number: three times its cube, 283335070392, contains three consecutive 3s; AI checked (A032751 Palindromic Super-3 Numbers.)
 
 4567
-* 4567 is the largest prime with consecutive increasing digits; (checked) (From OEIS) (A006055 Primes with consecutive (ascending) digits.)
+* 4567 is the only four-digit prime whose decimal digits are consecutive and increasing; AI checked (checked) (From OEIS) (A006055 Primes with consecutive (ascending) digits.)
 * 4567 is the smallest prime which is a concatenations of four consecutive numbers; A030471
 
 4624
@@ -5254,7 +5255,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 4983 is the smallest number n such that n<sup>10</sup>+10 and n<sup>10</sup>-10 are prime; A239506
 
 4994
-?? 4994 is conjectured to be the smallest palindrome whose reverse-and-add trajectory never reaches another palindrome; AI checked(A070001 Palindromic integers > 0, whose 'Reverse and Add!' trajectory (presumably) does not lead to another palindrome.)
+* As of December 2026, 4994 is conjectured to be the smallest palindrome whose reverse-and-add trajectory never reaches another palindrome; AI checked(A070001 Palindromic integers > 0, whose 'Reverse and Add!' trajectory (presumably) does not lead to another palindrome.)
 
 5000
 * 5000 is the largest number whose English name does not repeat any letters; (A059916 Nonnegative integers that when written out in full in English have no repeated letter.)
@@ -5271,7 +5272,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 5040 is the smallest magic product of a 4 by 4 multiplicative magic square; (A111030 Magic products of 4 X 4 multiplicative magic squares.)
 
 5041
-* 5041 is the largest square known of the form n!+1; (A085692 Squares which can be written as n!+1 for some n.) Brocard's problem.
+* As of December 2026, 5041 is the largest known square that is one more than a factorial: 5041 = 7! + 1 = 71<sup>2</sup>; AI checked (A085692 Squares which can be written as n!+1 for some n.) Brocard's problem.
 * 5041 is the smallest square containing 2n digits in which the sum of the first n digits equals that of the rest; (checked) (A068897 Squares containing 2n digits in which the sum of the first n digits = that of the rest.)
 
 5050
@@ -5306,7 +5307,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 
 5187
 * 5187 is the smallest number n such that &phi;(n) = (&phi;(n+1) + &phi;(n-1))/2; (checked with Mathematica) (A066167 Numbers n such that EulerPhi(n) = (EulerPhi(n+1) + EulerPhi(n-1))/2.)
-?? 5187 is the only known number with the same Euler totient as both its neighbors: &phi;(5186) = &phi;(5187) = &phi;(5188) = 2592; AI checked (stronger than above)
+* As of December 2026, 5187 is the only known number with the same Euler totient as both its neighbors: &phi;(5186) = &phi;(5187) = &phi;(5188) = 2592; AI checked (stronger than above)
 * 5187 is the smallest odd number having exactly three prime gaps in its factorization (5187 = 3*7*13*19) (submitted by Massimo Kofler); (A073495 Numbers having exactly three prime gaps in their factorization.)
 
 5238
@@ -5458,7 +5459,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 5986 is the smallest number such that together with its prime factors it contains every digit from 1 to 9 exactly once; (checked with Mathematica) (submitted a sequence - probably not accepted)
 
 5993
-?? 5993 is the largest known odd number that cannot be expressed as the sum of a prime and twice a square; AI checked (conjectured) (A046903 Largest odd number that can be represented in no more than n ways as p+2*i^2 where p is 1 or a prime and i >= 0.)
+* As of December 2026, 5993 is the largest known odd number that cannot be expressed as the sum of a prime and twice a square; AI checked (conjectured) (A046903 Largest odd number that can be represented in no more than n ways as p+2*i^2 where p is 1 or a prime and i >= 0.)
 
 6001
 * 6001 is the largest odd four-digit number whose cube is a concatenation of two or more smaller cubes, allowing zero; AI checked
@@ -5551,7 +5552,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 6504 is the smallest number that is the sum of 10 consecutive primes and also the sum of 10 consecutive semiprimes; A284102
 
 6526
-* 6526 is the smallest number whose tenth power contains the same set of digits as another tenth power; 133208
+* 6526 is the smallest number whose tenth power is an anagram of a different tenth power: those of 6526 and 7748; AI checked A133208
 
 6552
 * 6552 is the smallest sigma value for an amicable triple; A137231
@@ -5657,23 +5658,23 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 7396 is the smallest number n such that the first nine digits of the decimal part of n<sup>1/4</sup> is an anagram of the nonzero digits 1-9; A034279
 
 7425
-* 7425 is the smallest number n such that bitwise-AND of n and the sum of its proper divisors is n; A324897
+* 7425 is the smallest odd number n such that bitwise-AND of n and the sum of its proper divisors is n; A324897
 
 7447
 * 7447 is the smallest 4-digit palindrome which is also palindromic in binary (submitted by Andy Edwards); A007632
 
 7523
 * 7523 is the largest prime whose digits are distinct prime numbers; [Poo Sung] (checked) (mine A124674 Primes with distinct prime digits.) (A090742 a(n) = largest prime such that any n consecutive digits gives a distinct prime.) A090742
-?? NS 7523 is the largest left truncatable prime comprised of only prime digits -- it has them all; [Patterson] 
+* 7523 is the largest left-truncatable prime containing only prime digits, and it contains all four exactly once; AI checked [Patterson] 
 
 7525
 * 7525 is the smallest number n that is a concatenation of a and b so that a<sup>b</sup> begins with n; A273382
 
 7532
-* 7532 is the largest number whose digits are distinct prime numbers; (trivial) (submitted a sequence ??)
+* 7532 is the largest number whose digits are distinct prime numbers; (trivial)
 
 7549
-?? NS 7549 is the largest known prime p where no numbers of the form p-n<sup>2</sup> are prime;
+* As of December 2026, 7549 is the largest known prime that cannot be expressed as the sum of a prime and a nonzero square; AI checked
 
 7566
 * 7566 is the smallest product of four distinct primes sandwiched between products of three distinct primes (submitted by Massimo Kofler); A351382
@@ -5711,7 +5712,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 7849 is the smallest semiprime of the form n<sup>n+1</sup>-(n+1)<sup>n</sup>; A099498
 
 7859
-?? 7859 is the smallest happy number that is the sum of two cubes; A268583 the sequence is something else
+* 7859 is the smallest happy number that is the sum of the cubes of two happy numbers: 7859 = 10<sup>3</sup> + 19<sup>3</sup>; AI checked A268583 the sequence is something else
 
 7874
 * 7874 is the smallest number n such that the concatenation of n with n+2 gives a square: 8874<sup>2</sup> = 78747876; A115426
@@ -5744,7 +5745,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 8192 is 2 to the power 13; 
 
 8201
-?? NS 8201 is the largest odd number m such that Pi(m) = reversal(m); [Firoozbakht] not clear what is the function
+* 8201 is the largest odd number whose reversal equals the number of primes not exceeding it: &pi;(8201) = 1028; AI checked [Firoozbakht] not clear what is the function
 
 8208
 * 8208 is the only 4-digit number that equals the fourth power of its first digit plus the fourth power of the second digit plus the fourth power of the last two-digit number: 8208 = 8<sup>4</sup> + 2<sup>4</sup> + 8<sup>4</sup>; (checked with Mathematica)
@@ -5778,7 +5779,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 8542 is the largest integer that can't be represented as a sum of squares of numbers whose reciprocals sum to 1; A297896
 
 8569
-* 8569 is the smallest number n such that p<sup>2</sup> - 1 divides n<sup>2</sup> - 1 for every prime p dividing n; A287119
+* 8569 is the smallest squarefree composite number n such that p<sup>2</sup> &minus; 1 divides n<sup>2</sup> &minus; 1 for every prime p dividing n; A287119
 
 8609
 * 8609 is the largest distinct-digit pime: Pimes (pronounced with a long i) are primes whose digits contain circles, i.e., using only the digits 0, 6, 8, 9; Note that 6089 and 8069 are also distinct-digit pimes. [Trotter] (checked)
@@ -5816,7 +5817,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 8760 is the number of hour in a non-leap year; 
 
 8763
-* 8763 is the smallest number such that it and its successor have the same digits in their prime factorization: factors of 8763 are 2, 3, and 127, while factors of 8764 are 2, 2, 7, and 313; (A061665 Numbers n whose digits in their prime factorization are the same as those of the prime factorization of n+1.)
+* 8763 is the smallest number such that it and its successor have the same digits in their prime factorization: factors of 8763 are 3, 23, and 127, while factors of 8764 are 2, 2, 7, and 313; (A061665 Numbers n whose digits in their prime factorization are the same as those of the prime factorization of n+1.)
 
 8784
 * 8784 is the number of hours in a leap year; 
@@ -5878,7 +5879,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 9240 is the smallest number n such that the multiplicative group modulo n is the direct product of 6 cyclic groups; A272596
 
 9241
-* 9241 is the smallest prime whose representation in bases 2, 3, 4, and t are also prime when read in decimal; A236512
+* 9241 is the smallest prime whose representation in bases 2, 3, 4, and 5 are also prime when read in decimal; A236512
 
 9356
 * 9356 is the smallest number n such that &sigma;(n) = &sigma;(n - &phi;(n)); A228519
@@ -5939,7 +5940,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 9721 is the largest prime whose rearrangement of digits gives the famous Ramanujan number &mdash; 1729; [Gupta] (checked)
 
 9726
-* 9726 is the smallest number n such that n its square contains the same digits in the same proportion when written in base 5; A061659
+* 9726 is the smallest nontrivial number n such that n its square contains the same digits in the same proportion when written in base 5; A061659
 
 9742
 * 9742 is the largest number such that the difference between any two digits is always prime; [Russo] (trivial)
@@ -5986,7 +5987,7 @@ NVI 2801 is the smallest prime of the form Sum[7^i,{i,1,n}]; (this should a sequ
 * 9945 is the smallest number that can be achieved by dividing all the numbers 0 through 9 into five pairs, then taking the product of all the sums of pairs; A266917 the numbers should be spread out, so 01,23,45,67,89.
 
 9949
-* 9949 is the largest four-digit prime number containing no prime substrings; (checked) (A089771 Largest n-digit prime containing no prime substrings, or 0 if no such prime exists.)
+* 9949 is the largest four-digit prime number containing no proper prime substrings; (checked) (A089771 Largest n-digit prime containing no prime substrings, or 0 if no such prime exists.)
 
 9973
 * 9973 is the largest four-digit prime number; [Dobb] (checked)
@@ -6579,7 +6580,7 @@ NS 17424 is the smallest e-perfect number that is not e-unitary perfect; A322858
 
 23156 is the smallest number n such that the sum of its prime factors equals to the sum of sums of prime factors of three previous numbers; A075784
 
-23251 is the smallest home prime that is home to seven primes; A118756 133968
+23251 is the smallest home prime that is home to exactly seven numbers; A118756 133968
 
 23256 is the smallest oblong number such that the next oblong number (23562) is its anagram; A337784
 
@@ -7295,7 +7296,7 @@ There are 42042 palindromic primes with 11 digits; A016115
 
 77760 is Euler's totient of first cyclic number 142857; A087026
 
-77773 is the smallest home prime that is home to at least eight primes. In actuality, it is home to ten primes; A118756 A133971 A133973 A133974
+77773 is the smallest home prime that is home to at least eight numbers. In actuality, it is home to exactly ten numbers; A118756 A133971 A133973 A133974
 
 77777 is the smallest Haiku number: it is a haiku when written in English; A321235
 
